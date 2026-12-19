@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>雙北三大熱區去雜訊報告 V4｜屋齡≤25年純電梯・排除公寓・未來展望</title>
-  <meta name="description" content="全面移除公寓與>25年老屋干擾！鎖定三重、中和、永和、萬華（西門）屋齡25年以下純電梯大樓與捷運15分鐘兩房，精算0–5／5–10／10–20年單價與每坪月租、共構與10–25年社區實登比價，並整合交通體檢與2026–2033未來展望。" />
+  <title>雙北三大熱區去雜訊報告 V4.1｜≤25年純電梯兩房・透明公式＆官方依據直連</title>
+  <meta name="description" content="全面移除公寓與>25年老屋干擾！鎖定三重、中和、永和、萬華（西門）屋齡25年以下純電梯大樓與捷運15分鐘兩房，公開總價／每坪租金／投報／房貸公式，逐站直連樂居實登、591電梯2房排行與永慶社區實登，並整合交通體檢與2026–2033官方建設依據。" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="雙北熱區體檢 V4｜屋齡≤25年純電梯兩房・排除公寓・2026→2033展望" />
-  <meta property="og:description" content="全面移除公寓與25年以上老屋！三重・中和・永和・西門萬華 0–20年分齡電梯單價、7大共構宅＆10–25年實登清單、16站純電梯兩房每坪租金，加上政府建設與論壇展望。" />
+  <meta property="og:title" content="雙北熱區體檢 V4.1｜≤25年純電梯兩房・公式公開＆實登官方直連" />
+  <meta property="og:description" content="移除公寓與老宅！三重・中和・永和・西門萬華 0–20年分齡電梯單價、16站直連樂居＆591、≤25年社區直連永慶實登，加上透明計算公式、交通體檢與官方建設連結。" />
   <meta property="og:image" content="https://niuricky-git.github.io/taipei-living-report/og-cover.jpg" />
   <meta property="og:image:width" content="1280" />
   <meta property="og:image:height" content="720" />
@@ -882,6 +882,119 @@
     .st-done { background: var(--good-bg); color: var(--good); }
     .st-wip { background: var(--accent-soft); color: var(--accent); }
     .st-risk { background: var(--warn-bg); color: var(--warn); }
+
+    /* V4.1: Formula Breakdown & Verified Source Links */
+    .src-link-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed var(--border);
+    }
+    .src-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--accent);
+      background: #FFFFFF;
+      border: 1px solid #B7DDD6;
+      padding: 4px 10px;
+      border-radius: 999px;
+      transition: all .15s ease;
+      line-height: 1.4;
+    }
+    .src-pill:hover {
+      background: var(--accent);
+      color: #FFFFFF;
+      border-color: var(--accent);
+    }
+    .src-pill.alt {
+      color: var(--ink);
+      border-color: var(--border-strong);
+      background: #FAF9F6;
+    }
+    .src-pill.alt:hover {
+      background: var(--ink);
+      color: #FFFFFF;
+      border-color: var(--ink);
+    }
+    .formula-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+      margin: 10px 0;
+    }
+    @media (min-width: 680px) {
+      .formula-grid { grid-template-columns: 1fr 1fr; }
+    }
+    .formula-item {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 12.5px;
+      line-height: 1.6;
+    }
+    .formula-code {
+      display: inline-block;
+      margin-top: 4px;
+      padding: 3px 7px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12px;
+      color: var(--ink);
+      font-weight: 700;
+    }
+    .ref-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 11px;
+      margin-top: 10px;
+    }
+    @media (min-width: 680px) {
+      .ref-grid { grid-template-columns: 1fr 1fr; }
+    }
+    .ref-cat {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 13px;
+    }
+    .ref-cat h4 {
+      margin: 0 0 8px;
+      font-size: 13.5px;
+      font-weight: 800;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .ref-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 12.5px;
+      line-height: 1.5;
+    }
+    .ref-list a {
+      color: var(--accent);
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .ref-list a:hover { text-decoration: underline; }
+    .t-row-btn:focus-visible, .tier-item:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
   </style>
 </head>
 <body>
@@ -895,7 +1008,7 @@
       <a class="nav-pill" href="#traffic">交通：行人 vs 汽車</a>
       <a class="nav-pill" href="#safety">治安與社經</a>
       <a class="nav-pill" href="#decision">租買怎麼選</a>
-      <a class="nav-pill" href="#full-data">完整數據表</a>
+      <a class="nav-pill" href="#full-data">📐 公式＆官方依據</a>
     </div>
   </nav>
 
@@ -907,17 +1020,17 @@
         <img src="og-cover.jpg" alt="雙北淡水河與新店溪跨河捷運生活圈插畫" />
       </div>
       <div class="hero-body">
-        <div class="eyebrow">V4 升級｜純電梯大樓・屋齡 ≤25 年（移除公寓與老宅）</div>
+        <div class="eyebrow">V4.1 升級｜屋齡 ≤25 年純電梯・透明公式＆實登官方直連</div>
         <h1>三重・中永和・西門（萬華）<br />屋齡 25 年以下電梯兩房與未來展望</h1>
         <p class="hero-sub">
-          <strong>全面移除公寓與屋齡 25 年以上老屋干擾！</strong>嚴格鎖定「捷運步行 ≤15 分鐘・<strong>純電梯大樓・屋齡 ≤25 年</strong>」，即時切換 <strong>0–5 / 5–10 / 10–20 年</strong>分齡買價與每坪月租，搭配共構宅＆10–25 年成熟社區實登比價、交通體檢與 <strong>2026/12 政府建設＆論壇展望</strong>。
+          <strong>全面移除公寓與屋齡 25 年以上老屋干擾！</strong>嚴格鎖定「捷運步行 ≤15 分鐘・<strong>純電梯大樓・屋齡 ≤25 年</strong>」，公開所有<strong>總價／每坪租金／投報／房貸公式</strong>，逐站直連樂居＆591、社區直連永慶實登，並整合交通體檢與 <strong>2026/12 官方建設依據</strong>。
         </p>
         <div class="hero-actions">
           <a class="btn btn-dark" href="#housing" style="text-decoration:none;">
             <span>🏢</span> 直看 ≤25 年純電梯兩房精算
           </a>
-          <a class="btn" href="#tiers-outlook" style="text-decoration:none;">
-            <span>🔮</span> 同屋齡比價＆未來展望
+          <a class="btn" href="#sources-formulas" style="text-decoration:none;">
+            <span>📚</span> 公式＆官方依據連結
           </a>
           <button class="btn btn-primary" id="btnCopyLine" type="button">
             <span>💬</span> 複製 LINE 分享文案
@@ -927,8 +1040,8 @@
           </button>
         </div>
         <div class="hero-meta">
-          <span>🏢 嚴格口徑：零公寓・零 &gt;25 年老屋｜16 捷運站 0–20 年分齡電梯＋10–25 年實登社區</span>
-          <span>📊 更新基準：2026/12/18 樂居（純大樓扣車位）／永慶實登／591 電梯 2 房</span>
+          <span>🏢 嚴格口徑：零公寓・零 &gt;25 年老屋｜16 捷運站直連樂居＆591＋≤25年社區直連永慶實登</span>
+          <span>📊 更新基準：2026/12/18 內政部實登／樂居／永慶／591／警政署／TomTom／雙北捷運局</span>
         </div>
       </div>
     </header>
@@ -1224,6 +1337,49 @@
         <div style="margin-top:10px;font-size:12.5px;color:var(--ink-2);line-height:1.6;" id="mrtScopeSummary">
           📌 <strong>當前精算口徑：</strong>捷運站 800–1,000m（步行 ≤15 分鐘）<strong>純電梯大樓 2 房・屋齡 0–20 年綜合</strong>（樂居官方分桶切至 0–5 / 5–10 / 10–20 年，全面排除公寓與 26 年以上老大樓；20–25 年具體社區實登請見下方圖表 7C）。
         </div>
+        <details class="acc" id="accFormulaBox" style="margin-top:12px;">
+          <summary>
+            <span>📐 透明公式拆解：各站「推估總價 / 每坪月租 / 投報 / 房貸」怎麼算？（非單一待售物件）</span>
+            <span class="acc-arrow">點擊看公式</span>
+          </summary>
+          <div class="acc-body">
+            <div class="callout warn" style="margin-top:0;margin-bottom:10px;" id="formulaWorkedEx">
+              <strong>⚠️ 重要說明：</strong>各站卡片顯示的「推估總價」皆為<strong>公式基準試算（樂居生活圈均價 × 權狀坪數，不含車位）</strong>，並非單一待售房屋！
+            </div>
+            <div class="formula-grid">
+              <div class="formula-item">
+                <strong>1. 推估總價（不含車位與裝潢）</strong><br />
+                以樂居實登「扣除車位後之純電梯住宅大樓均價」乘上選定權狀坪數：
+                <div class="formula-code">推估總價(萬) ＝ 樂居該站該屋齡均價 × 坪數</div>
+              </div>
+              <div class="formula-item">
+                <strong>2. 0–20 年純電梯綜合均價</strong><br />
+                避開官方 <code>20–30年</code> 桶混入 26–30 年老屋，取 0–5／5–10／10–20 年三段等權平均：
+                <div class="formula-code">綜合均價 ＝ (0–5年 ＋ 5–10年 ＋ 10–20年) ÷ 有效段數</div>
+              </div>
+              <div class="formula-item">
+                <strong>3. 每坪月租金 ＆ 年化毛租金投報率</strong><br />
+                對照 591 站點 1,000m 純電梯 2 房中位月租（不含裝潢、管理費、稅金與空置期）：
+                <div class="formula-code">每坪月租 ＝ 月租 ÷ 坪數｜毛投報 ＝ (月租×12) ÷ (總價×1萬)</div>
+              </div>
+              <div class="formula-item">
+                <strong>4. 30 年 8 成房貸月付 ＆ 房貸倍率</strong><br />
+                本息平均攤還（年利率 2.2%，月利率 r ＝ 2.2% ÷ 12，360 期，每貸 100 萬月付約 3,797 元）：
+                <div class="formula-code">月付 ＝ 總價×80% × [r(1+r)^360 ÷ ((1+r)^360−1)]</div>
+              </div>
+            </div>
+            <div style="font-size:12.5px;color:var(--ink-2);margin-top:8px;">
+              <strong>🔎 想直接看「1,400–1,800 萬・屋齡 ≤25 年」真實待售與實登物件？</strong>點下方直連查驗：
+            </div>
+            <div class="src-link-row" style="border-top:none;padding-top:4px;margin-top:4px;">
+              <a class="src-pill" href="https://www.leju.com.tw/map/region?mode=price&city=F&area=F234&sid=10952" target="_blank" rel="noopener">🔎 樂居・永安市場實登 ↗</a>
+              <a class="src-pill" href="https://community.yungching.com.tw/building/10594/detail" target="_blank" rel="noopener">🏢 永慶・微風VILLA (15年 64.9萬) ↗</a>
+              <a class="src-pill" href="https://community.yungching.com.tw/building/211/price" target="_blank" rel="noopener">🏢 永慶・雙捷金鑽 (15.7年 實登1,656萬) ↗</a>
+              <a class="src-pill alt" href="https://buy.yungching.com.tw/list/%E6%96%B0%E5%8C%97%E5%B8%82-%E6%B0%B8%E5%92%8C%E5%8D%80_c/1500-2000_price/%E9%9B%BB%E6%A2%AF%E5%A4%A7%E5%BB%88_type" target="_blank" rel="noopener">📋 永慶永和 1,500–2,000萬電梯待售 ↗</a>
+              <a class="src-pill alt" href="https://buy.yungching.com.tw/list/%E6%96%B0%E5%8C%97%E5%B8%82-%E4%B8%AD%E5%92%8C%E5%8D%80_c/1500-1600_price/%E9%9B%BB%E6%A2%AF%E5%A4%A7%E5%BB%88,%E8%8F%AF%E5%BB%88_type" target="_blank" rel="noopener">📋 永慶中和 1,500–1,600萬電梯待售 ↗</a>
+            </div>
+          </div>
+        </details>
       </div>
 
       <!-- Chart 5: Controlled 2BR Metric Switcher -->
@@ -1253,9 +1409,9 @@
       <div class="card">
         <div class="card-title">
           <span>圖表 6｜逐站實測：16 捷運站「≤20年電梯買價 × 月租 × 每坪月租」</span>
-          <span class="badge b-neutral">點任一站看三段分齡價</span>
+          <span class="badge b-neutral">點任一站看三段分齡＋直連實登</span>
         </div>
-        <p class="card-desc">隨上方屋齡切換器即時重算 16 站單價、總價與毛投報！點任一列可一次核對該站 <strong>0–5 年 / 5–10 年 / 10–20 年</strong>完整實登均價：</p>
+        <p class="card-desc">隨上方屋齡切換器即時重算 16 站單價、公式推估總價與毛投報！點任一列即可核對該站 <strong>0–5 / 5–10 / 10–20 年</strong>完整實登均價，並直接跳轉<strong>樂居實登</strong>與 <strong>591 電梯 2 房排行</strong>查驗：</p>
         <div class="seg-bar" id="mrtStationTabs" style="margin-bottom:12px;">
           <button class="seg-btn active" data-d="all" type="button">全部 16 站</button>
           <button class="seg-btn" data-d="sanchong" type="button">三重（5 站）</button>
@@ -1613,6 +1769,63 @@
           </ol>
         </div>
       </details>
+
+      <!-- V4.1: Verified Authoritative Source Links Library -->
+      <div class="card" id="sources-formulas" style="margin-top:14px;scroll-margin-top:66px;">
+        <div class="card-title">
+          <span>📚 重要官方依據＆原始資料連結庫（全數可直連查驗）</span>
+          <span class="badge b-good">2026/12 實測核驗</span>
+        </div>
+        <p class="card-desc">
+          報告內每一個數據皆對應公開官方統計或平台實價登錄（圖表 6 的 16 個捷運站點與圖表 7C 的 36 筆社區卡片展開後亦可直接點擊跳轉）：
+        </p>
+        <div class="ref-grid">
+          <div class="ref-cat">
+            <h4>🏢 房價實價登錄（官方＆樂居／永慶）</h4>
+            <ul class="ref-list">
+              <li><a href="https://lvr.land.moi.gov.tw/" target="_blank" rel="noopener">內政部不動產交易實價查詢服務網 ↗</a>（原始實登母資料庫）</li>
+              <li><a href="https://www.leju.com.tw/map/region?mode=price&city=F&area=F234&sid=10952" target="_blank" rel="noopener">樂居・永安市場實登 ↗</a> ｜ <a href="https://www.leju.com.tw/map/region?mode=price&city=F&area=F234&sid=10953" target="_blank" rel="noopener">頂溪 ↗</a> ｜ <a href="https://www.leju.com.tw/map/region?mode=price&city=F&area=F234&sid=10955" target="_blank" rel="noopener">四號公園 ↗</a></li>
+              <li><a href="https://www.leju.com.tw/map/region?mode=price&city=F&area=F235&sid=10948" target="_blank" rel="noopener">樂居・景安站 ↗</a> ｜ <a href="https://www.leju.com.tw/map/region?mode=price&city=F&area=F235&sid=10950" target="_blank" rel="noopener">南勢角 ↗</a> ｜ <a href="https://www.leju.com.tw/map/region?mode=price&city=F&area=F235&sid=11172" target="_blank" rel="noopener">中和市區 ↗</a></li>
+              <li><a href="https://www.leju.com.tw/map/region?mode=price&city=F&area=F241&sid=10996" target="_blank" rel="noopener">樂居・三重站 ↗</a> ｜ <a href="https://www.leju.com.tw/map/region?mode=price&city=F&area=F241&sid=10476" target="_blank" rel="noopener">二重左岸 ↗</a> ｜ <a href="https://www.leju.com.tw/map/region?mode=price&city=F&area=F241&sid=11343" target="_blank" rel="noopener">先嗇宮 ↗</a></li>
+              <li><a href="https://www.leju.com.tw/map/region?mode=price&city=A&area=A108&sid=10293" target="_blank" rel="noopener">樂居・西門站 ↗</a> ｜ <a href="https://www.leju.com.tw/map/region?mode=price&city=A&area=A108&sid=10294" target="_blank" rel="noopener">龍山寺 ↗</a> ｜ <a href="https://www.leju.com.tw/map/region?mode=price&city=A&area=A106&sid=10337" target="_blank" rel="noopener">大安站對照 ↗</a></li>
+              <li><a href="https://buy.yungching.com.tw/list/%E6%96%B0%E5%8C%97%E5%B8%82-%E6%B0%B8%E5%92%8C%E5%8D%80_c/1500-2000_price/%E9%9B%BB%E6%A2%AF%E5%A4%A7%E5%BB%88_type" target="_blank" rel="noopener">永慶永和 1,500–2,000萬電梯待售 ↗</a> ｜ <a href="https://buy.yungching.com.tw/list/%E6%96%B0%E5%8C%97%E5%B8%82-%E4%B8%AD%E5%92%8C%E5%8D%80_c/1500-1600_price/%E9%9B%BB%E6%A2%AF%E5%A4%A7%E5%BB%88,%E8%8F%AF%E5%BB%88_type" target="_blank" rel="noopener">中和 1,500–1,600萬電梯待售 ↗</a></li>
+            </ul>
+          </div>
+
+          <div class="ref-cat">
+            <h4>🏠 租金行情（591 電梯大樓 2 房排行）</h4>
+            <ul class="ref-list">
+              <li><a href="https://rent.591.com.tw/market/rank?region_id=3&pattern=two-bedroom&shape=2" target="_blank" rel="noopener">591 新北市全區「電梯大樓 2 房」租金排行 ↗</a></li>
+              <li><a href="https://rent.591.com.tw/market/rank?region_id=3&section_id=43&pattern=two-bedroom&shape=2&sort=price_desc" target="_blank" rel="noopener">591 三重區・電梯 2 房行情 ↗</a></li>
+              <li><a href="https://rent.591.com.tw/market/rank?region_id=3&section_id=38&pattern=two-bedroom&shape=2&sort=price_desc" target="_blank" rel="noopener">591 中和區・電梯 2 房行情 ↗</a></li>
+              <li><a href="https://rent.591.com.tw/market/rank?region_id=3&section_id=37&pattern=two-bedroom&shape=2&sort=price_desc" target="_blank" rel="noopener">591 永和區・電梯 2 房行情 ↗</a>（<a href="https://rent.591.com.tw/market/rank?region_id=3&section_id=37&rank_type=community&pattern=two-bedroom&shape=2&sort=price_desc" target="_blank" rel="noopener">永和社區排行 ↗</a>）</li>
+              <li><a href="https://rent.591.com.tw/market/rank?region_id=1&pattern=two-bedroom&shape=2&sort=price_desc" target="_blank" rel="noopener">591 台北市全區（含萬華／大安）電梯 2 房排行 ↗</a></li>
+            </ul>
+          </div>
+
+          <div class="ref-cat">
+            <h4>🚦 交通事故、尖峰壅塞與人行道依據</h4>
+            <ul class="ref-list">
+              <li><a href="https://roadsafety.tw/" target="_blank" rel="noopener">交通部道安總動員（A1/A2 事故儀表板）↗</a> ｜ <a href="https://roadsafety.tw/AccLocCbi" target="_blank" rel="noopener">肇事熱點地圖 ↗</a></li>
+              <li><a href="https://www.tomtom.com/traffic-index/city/taipei" target="_blank" rel="noopener">TomTom Traffic Index 2025 台北市（晚尖峰 92%／15.2km/h）↗</a></li>
+              <li><a href="https://www.tomtom.com/traffic-index/city/new-taipei/" target="_blank" rel="noopener">TomTom Traffic Index 2025 新北市（晚尖峰 64.6%／20.5km/h）↗</a></li>
+              <li><a href="https://www.nlma.gov.tw/ch/legislation/law&amp;regups/87" target="_blank" rel="noopener">內政部國土署・市區道路人行道淨寬 1.5m 設計標準 ↗</a></li>
+              <li><a href="https://today.line.me/tw/v3/article/8nNyB7M" target="_blank" rel="noopener">立法院預算中心：全國市區人行道淨寬與改善進度查核 ↗</a></li>
+            </ul>
+          </div>
+
+          <div class="ref-cat">
+            <h4>🔮 2026–2033 政府建設＆治安所得官方庫</h4>
+            <ul class="ref-list">
+              <li><a href="https://www.ntpc.gov.tw/ch/home.jsp?id=e8ca970cde5c00e1&dataserno=b2689728fe6f192a2cb27cee28cf132d" target="_blank" rel="noopener">新北市府 2026/12/08 新聞：三重安芯中心（第二行政中心）啟用 ↗</a></li>
+              <li><a href="https://www.uro.ntpc.gov.tw/News/Detail/d9d7d6c0-c079-40e6-8421-e31db2ea77e8" target="_blank" rel="noopener">新北市都更處 2026/09/19：永和大陳單元 7 啟動拆除 ↗</a></li>
+              <li><a href="https://www.dorts.gov.taipei/cp.aspx?n=E564EC7795D2B5BC&s=DCE9340E1517C522" target="_blank" rel="noopener">台北捷運局：萬大中和樹林線一期 ↗</a> ｜ <a href="https://www.dorts.gov.taipei/cp.aspx?n=7CEEE7ECF48CE83F" target="_blank" rel="noopener">環狀線北環／南環 ↗</a></li>
+              <li><a href="https://www.taipeitwins.com/tw/developmentProgress/" target="_blank" rel="noopener">台北雙星官方開發進度 ↗</a>（<a href="https://www.taipeitwins.com/tw/article/65/" target="_blank" rel="noopener">2026 最新進度 FAQ ↗</a>）</li>
+              <li><a href="https://www.npa.gov.tw/ch/app/folder/592" target="_blank" rel="noopener">內政部警政署・警政刑案統計專區 ↗</a> ｜ <a href="https://www.fia.gov.tw/WEB/fia/ias/ISA-index.html" target="_blank" rel="noopener">財政部綜所稅所得核定專冊 ↗</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
     </section>
 
     <footer>
@@ -2031,53 +2244,77 @@
         elevSub: "大安站 49,900 / 忠孝敦化 45,900 元（2026/12）" }
     ];
 
+    const RENT591_URL = {
+      sanchong: "https://rent.591.com.tw/market/rank?region_id=3&section_id=43&pattern=two-bedroom&shape=2&sort=price_desc",
+      zhonghe:  "https://rent.591.com.tw/market/rank?region_id=3&section_id=38&pattern=two-bedroom&shape=2&sort=price_desc",
+      yonghe:   "https://rent.591.com.tw/market/rank?region_id=3&section_id=37&pattern=two-bedroom&shape=2&sort=price_desc",
+      wanhua:   "https://rent.591.com.tw/market/rank?region_id=1&pattern=two-bedroom&shape=2&sort=price_desc",
+      daan:     "https://rent.591.com.tw/market/rank?region_id=1&pattern=two-bedroom&shape=2&sort=price_desc"
+    };
+
     const MRT_STATIONS = [
       { d: "wanhua", dist: "萬華", color: "#C2410C", name: "西門站", line: "板南 / 綠線",
+        lejuUrl: "https://www.leju.com.tw/map/region?mode=price&city=A&area=A108&sid=10293",
         prices: { all20: 92.26, y0_5: 107.20, y5_10: 86.80, y10_20: 82.78 }, rentElev: 45000, newRange: "104–139.6 萬",
         note: "雙捷免跨河！純電梯 2 房月租 45,000 元直逼忠孝敦化；0–5 年已破百（107.2 萬），5–10 年回落至 86.8 萬、毛投報 2.49%。" },
       { d: "wanhua", dist: "萬華", color: "#C2410C", name: "龍山寺站", line: "板南線",
+        lejuUrl: "https://www.leju.com.tw/map/region?mode=price&city=A&area=A108&sid=10294",
         prices: { all20: 86.73, y0_5: 107.36, y5_10: 77.82, y10_20: 75.00 }, rentElev: 38800, newRange: "83.7–112.7 萬",
         note: "0–5 年新大樓衝上 107.4 萬，但 5–10 年（77.8 萬）與 10–20 年（75.0 萬）幾乎與新北核心站同價，新舊體感差距極大。" },
       { d: "sanchong", dist: "三重", color: "#0F766E", name: "三重站", line: "新蘆 / 機捷",
+        lejuUrl: "https://www.leju.com.tw/map/region?mode=price&city=F&area=F241&sid=10996",
         prices: { all20: 79.13, y0_5: 94.35, y5_10: 76.78, y10_20: 66.27 }, rentElev: 33000, newRange: "80.5–114.6 萬",
         note: "雙捷＋CITYLINK 帶動 0–5 年衝上 94.4 萬，但 10–20 年只要 66.3 萬（如雙捷金鑽 67.3 萬），折舊斷層達 -28.1 萬/坪！" },
       { d: "sanchong", dist: "三重", color: "#0F766E", name: "二重左岸（近先嗇宮）", line: "新蘆線",
+        lejuUrl: "https://www.leju.com.tw/map/region?mode=price&city=F&area=F241&sid=10476",
         prices: { all20: 66.97, y0_5: 75.20, y5_10: 58.73, y10_20: null }, rentElev: 34500, newRange: "72.1–82.3 萬",
         note: "全新重劃區（無 10–20 年舊大樓），5–10 年僅 58.7 萬為全場最低；電梯 2 房月租 34.5k，投報支撐力強。" },
       { d: "sanchong", dist: "三重", color: "#0F766E", name: "台北橋站", line: "新蘆線",
+        lejuUrl: "https://www.leju.com.tw/map/region?mode=price&city=F&area=F241&sid=10485",
         prices: { all20: 73.55, y0_5: 76.39, y5_10: 72.02, y10_20: 72.25 }, rentElev: 34300, newRange: "76.4–82.7 萬",
         note: "1 站進大橋頭！濾掉老屋後 0–20 年各段皆穩在 72–76 萬（非 68 萬），配電梯 2 房月租 34.3k 投報仍達 2.24%。" },
       { d: "sanchong", dist: "三重", color: "#0F766E", name: "菜寮站", line: "新蘆線",
+        lejuUrl: "https://www.leju.com.tw/map/region?mode=price&city=F&area=F241&sid=10483",
         prices: { all20: 73.94, y0_5: 82.63, y5_10: 67.90, y10_20: 71.28 }, rentElev: 32500, newRange: "77.0–89.8 萬",
         note: "三重行政中心生活單純；5–10 年均價 67.9 萬親民，0–5 年新大樓已站上 82.6 萬。" },
       { d: "sanchong", dist: "三重", color: "#0F766E", name: "先嗇宮站", line: "新蘆線",
+        lejuUrl: "https://www.leju.com.tw/map/region?mode=price&city=F&area=F241&sid=11343",
         prices: { all20: 73.04, y0_5: 80.65, y5_10: 71.15, y10_20: 67.33 }, rentElev: 32000, newRange: "73.3–82.3 萬",
         note: "2026/12 新北第二行政中心「安芯中心」正式啟用！0–5 年站上 80.7 萬，10–20 年仍在 67.3 萬。" },
       { d: "yonghe", dist: "永和", color: "#4338CA", name: "頂溪站", line: "新蘆線",
+        lejuUrl: "https://www.leju.com.tw/map/region?mode=price&city=F&area=F234&sid=10953",
         prices: { all20: 82.01, y0_5: 92.55, y5_10: 76.06, y10_20: 77.41 }, rentElev: 33000, newRange: "91.7–110.1 萬",
         note: "1 站進北市古亭！0–5 年 92.6 萬、10–20 年仍守 77.4 萬極度抗跌，是新北最保值單站之一。" },
       { d: "yonghe", dist: "永和", color: "#4338CA", name: "永安市場站", line: "新蘆線",
+        lejuUrl: "https://www.leju.com.tw/map/region?mode=price&city=F&area=F234&sid=10952",
         prices: { all20: 74.70, y0_5: 79.70, y5_10: 73.13, y10_20: 71.26 }, rentElev: 35000, newRange: "80.0–120.6 萬",
         note: "移除 30–45 年老宅後真實行情是 71.3–79.7 萬（四號公園 10–20 年更達 78.5 萬）！電梯 2 房月租 35k，毛投報 2.25%。" },
       { d: "yonghe", dist: "永和", color: "#4338CA", name: "景平站（永和側）", line: "環狀線",
+        lejuUrl: "https://www.leju.com.tw/map/region?mode=price&city=F&area=F234&sid=10957",
         prices: { all20: 76.23, y0_5: 87.58, y5_10: 73.44, y10_20: 67.68 }, rentElev: 30000, newRange: "78.0–87.6 萬",
         note: "環狀線＋保二公辦都更題材推升 0–5 年至 87.6 萬，但 10–20 年電梯 67.7 萬仍是永和親民切入點。" },
       { d: "zhonghe", dist: "中和", color: "#D97706", name: "景安站", line: "新蘆 / 環狀",
+        lejuUrl: "https://www.leju.com.tw/map/region?mode=price&city=F&area=F235&sid=10948",
         prices: { all20: 75.63, y0_5: 83.02, y5_10: 74.85, y10_20: 69.02 }, rentElev: 29400, newRange: "75.0–89.3 萬",
         note: "2025 新北交易王（446 件）！雙捷轉乘，0–5 年 83.0 萬、10–20 年 69.0 萬（景安香榭 66.6 萬），電梯 2 房月租 29.4k。" },
       { d: "zhonghe", dist: "中和", color: "#D97706", name: "南勢角站", line: "新蘆線",
+        lejuUrl: "https://www.leju.com.tw/map/region?mode=price&city=F&area=F235&sid=10950",
         prices: { all20: 69.33, y0_5: 71.56, y5_10: 69.34, y10_20: 67.08 }, rentElev: 30000, newRange: "71.6–78.0 萬",
         note: "四區唯一 0–20 年三段皆守在 67–72 萬的親民電梯站（如太陽帝國 4.5 年 75.7 萬），25 坪總價約 1,733 萬。" },
       { d: "zhonghe", dist: "中和", color: "#D97706", name: "景平站（中和側）", line: "環狀線",
+        lejuUrl: "https://www.leju.com.tw/map/region?mode=price&city=F&area=F234&sid=10957",
         prices: { all20: 76.23, y0_5: 87.58, y5_10: 73.44, y10_20: 67.68 }, rentElev: 30000, newRange: "78.0–87.6 萬",
         note: "鄰景平路保二總隊 84 億公辦都更，0–5 年新大樓站上 87.6 萬，電梯 2 房月租 30k。" },
       { d: "zhonghe", dist: "中和", color: "#D97706", name: "中和站（市區）", line: "環狀 / 萬大",
+        lejuUrl: "https://www.leju.com.tw/map/region?mode=price&city=F&area=F235&sid=11172",
         prices: { all20: 75.59, y0_5: 85.84, y5_10: 75.49, y10_20: 65.45 }, rentElev: 30000, newRange: "78.3–85.8 萬",
         note: "2027 年底萬大線 LG06 交會雙捷（地下連通道已完工），0–5 年已站上 85.8 萬，10–20 年只要 65.5 萬具補漲空間。" },
       { d: "daan", dist: "大安(對照)", color: "#64748B", name: "大安站", line: "紅線 / 文湖",
+        lejuUrl: "https://www.leju.com.tw/map/region?mode=price&city=A&area=A106&sid=10337",
         prices: { all20: 172.32, y0_5: 179.78, y5_10: 194.76, y10_20: 142.42 }, rentElev: 49900, newRange: "179–195 萬",
         note: "蛋黃對照基準：≤20 年純電梯均價高達 172.3 萬（25 坪逾 4,300 萬），毛投報僅 1.39%。" },
       { d: "daan", dist: "大安(對照)", color: "#64748B", name: "忠孝敦化站", line: "板南線",
+        lejuUrl: "https://www.leju.com.tw/map/region?mode=price&city=A&area=A106&sid=10334",
         prices: { all20: 164.43, y0_5: 197.15, y5_10: 151.86, y10_20: 144.27 }, rentElev: 45900, newRange: "152–197 萬",
         note: "東區板南線對照：0–5 年新大樓近 200 萬/坪，但電梯 2 房月租 45.9k 竟只比西門站（45k）多 900 元！" }
     ];
@@ -2104,6 +2341,18 @@
       document.getElementById("mrtBadgeTag").textContent = `${curMrtPing} 坪・${ageLabel}`;
       document.getElementById("mrtScopeSummary").innerHTML =
         `📌 <strong>當前精算口徑：</strong>捷運站 800–1,000m（步行 ≤15 分鐘）<strong>${ageLabel}・純 2 房</strong>（🔒 已徹底移除公寓與 26 年以上老屋），以樂居 2026/12 捷運圈分齡大樓實登 × <strong>${curMrtPing} 坪</strong>（不含車位）估算買價，對應 591 站點 1,000m 電梯 2 房中位月租換算每坪月租與投報率。`;
+      const exEl = document.getElementById("formulaWorkedEx");
+      if (exEl) {
+        const yongan = MRT_STATIONS.find(s => s.name === "永安市場站");
+        const p = yongan.prices[curAgeBand];
+        const tot = Math.round(p * curMrtPing);
+        const rpp = Math.round(yongan.rentElev / curMrtPing);
+        const yld = ((yongan.rentElev * 12) / (p * curMrtPing * 10000)) * 100;
+        const pmt = Math.round(p * curMrtPing * 10000 * 0.8 * PMT_FACTOR);
+        exEl.innerHTML =
+          `<strong>⚠️ 重要說明（為什麼沒有「單一物件連結」？）：</strong>各站卡片顯示的「推估總價」是<strong>公式基準試算（均價 × 坪數，不含車位）</strong>，並非特定一間待售房。<br />` +
+          `<span class="num"><strong>📐 即時驗算（以永安市場站・${ageLabel}・${curMrtPing}坪為例）：</strong>單價 <strong>${p.toFixed(2)} 萬</strong> × ${curMrtPing} 坪 ＝ <strong>約 ${tot.toLocaleString()} 萬</strong>｜每坪月租 35,000 ÷ ${curMrtPing} ＝ <strong>${rpp.toLocaleString()} 元/坪</strong>｜毛投報 (35,000×12) ÷ ${tot.toLocaleString()}萬 ＝ <strong>${yld.toFixed(2)}%</strong>｜8 成 30 年月付約 <strong>${pmt.toLocaleString()} 元</strong>（註：舊版 V3 全屋齡含老宅均價 67.73萬 × 22坪 ＝ 1,490 萬；V4 移除 &gt;25年老屋後 22 坪實為 1,568–1,753 萬）。</span>`;
+      }
     }
 
     function renderHousingSection() {
@@ -2238,8 +2487,9 @@
         const yBadge = yld >= 2.2 ? "b-good" : (yld >= 1.9 ? "b-neutral" : "b-warn");
         const pTag = hasBand ? `買 ${price.toFixed(1)}萬/坪` : `無10–20年(均${price.toFixed(1)}萬)`;
         const p10Str = s.prices.y10_20 !== null ? `${s.prices.y10_20.toFixed(2)}萬` : "新重劃無樣本";
+        const rentUrl = RENT591_URL[s.d];
         return `
-          <button type="button" class="t-row-btn" style="padding:11px 13px;margin-bottom:7px;">
+          <div role="button" tabindex="0" class="t-row-btn" style="padding:11px 13px;margin-bottom:7px;">
             <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px;">
               <div style="display:flex;align-items:center;gap:7px;min-width:140px;">
                 <span style="width:9px;height:9px;border-radius:50%;background:${s.color};flex-shrink:0;"></span>
@@ -2263,16 +2513,31 @@
                   <strong>📊 樂居 ≤20 年分齡電梯：</strong>0–5年 <strong>${s.prices.y0_5.toFixed(2)}萬</strong> ｜ 5–10年 <strong>${s.prices.y5_10.toFixed(2)}萬</strong> ｜ 10–20年 <strong>${p10Str}</strong>
                 </div>
                 <div class="num" style="margin-bottom:4px;">
-                  <strong>🏷️ ${curMrtPing} 坪（${ageLabel}）推估總價：</strong>約 ${tot.toLocaleString()} 萬（不含車位，毛投報 ${yld.toFixed(2)}%）｜
+                  <strong>🏷️ ${curMrtPing} 坪（${ageLabel}）公式推估總價：</strong>約 ${tot.toLocaleString()} 萬（${price.toFixed(2)}萬 × ${curMrtPing}坪，不含車位・非單一物件｜毛投報 ${yld.toFixed(2)}%）｜
                   <strong>🏗️ 新案實登區間：</strong>${s.newRange}
                 </div>
                 <div><strong>💡 站點現場重點：</strong>${s.note}</div>
+                <div class="src-link-row">
+                  <a class="src-pill" href="${s.lejuUrl}" target="_blank" rel="noopener">🔎 查樂居「${s.name}」實登 ↗</a>
+                  <a class="src-pill alt" href="${rentUrl}" target="_blank" rel="noopener">🏠 看 591「${s.dist}」電梯2房排行 ↗</a>
+                </div>
               </div>
             </div>
-          </button>`;
+          </div>`;
       }).join("");
 
-      box.querySelectorAll(".t-row-btn").forEach(b => b.addEventListener("click", () => b.classList.toggle("open")));
+      box.querySelectorAll(".t-row-btn").forEach(b => {
+        b.addEventListener("click", e => {
+          if (e.target.closest("a")) return;
+          b.classList.toggle("open");
+        });
+        b.addEventListener("keydown", e => {
+          if ((e.key === "Enter" || e.key === " ") && !e.target.closest("a")) {
+            e.preventDefault();
+            b.classList.toggle("open");
+          }
+        });
+      });
     }
 
     document.getElementById("mrtAgeBar").addEventListener("click", e => {
@@ -2545,15 +2810,15 @@
     document.getElementById("btnCopyLine").addEventListener("click", async () => {
       const url = window.location.href;
       const text =
-        "🏢 雙北三大熱區去雜訊報告 V4（純電梯大樓・屋齡 ≤25 年｜已徹底移除公寓）\n" +
-        "✔ 嚴選 ≤25 年純電梯：0–5／5–10／10–20 年樂居 2026/12 分齡行情即時切換\n" +
-        "✔ 16 站捷運 15 分鐘純 2 房：單價、25坪總價、月租、每坪租金＆毛投報精算\n" +
-        "✔ 同級社區比價：捷運共構／0–5年／5–10年／10–25年成熟電梯實登＋避雷清單\n" +
-        "✔ 2026/12 政府建設進度（安芯中心・萬大線・大陳・雙子星）＋交通雙視角＆治安總表\n" +
+        "🏢 雙北三大熱區去雜訊報告 V4.1（屋齡 ≤25 年純電梯・零公寓｜公式＆實登直連）\n" +
+        "✔ 透明公式全公開：推估總價、每坪月租、毛投報＆30年8成房貸即時試算\n" +
+        "✔ 16 站捷運 15 分鐘純電梯 2 房：0–5／5–10／10–20 年分齡精算，逐站直連樂居實登＆591\n" +
+        "✔ 同級社區實登比價：共構／0–5／5–10／10–25 年成熟電梯直連永慶實登＋避雷清單\n" +
+        "✔ 附內政部實登、道安總動員、TomTom、國土署與 2026/12 政府建設官方依據庫\n" +
         "直接點開看互動圖表 👇\n" + url;
       try {
         await navigator.clipboard.writeText(text);
-        showToast("✅ 已複製 V4 LINE 分享文案，可直接貼到群組！");
+        showToast("✅ 已複製 V4.1 LINE 分享文案，可直接貼到群組！");
       } catch {
         const ta = document.createElement("textarea");
         ta.value = text;
@@ -2561,7 +2826,7 @@
         ta.select();
         document.execCommand("copy");
         ta.remove();
-        showToast("✅ 已複製 V4 LINE 分享文案！");
+        showToast("✅ 已複製 V4.1 LINE 分享文案！");
       }
     });
 
@@ -2962,57 +3227,57 @@
       codev: {
         note: "鎖定「出站即到家（0 分鐘）」捷運共構宅！注意各棟屋齡差高達 19 年（潤泰 CITY PARK 1 年 vs 美麗永安 20 年），且萬華目前無住宅型捷運共構宅，另列 2–4 分鐘對照組。",
         items: [
-          { d: "sanchong", name: "潤泰 CITY PARK", tag: "雙捷共構・CITYLINK", station: "三重站（機捷＋中和新蘆）", age: "屋齡 ~1 年（2025 完工）", units: "434–439 戶", priceNum: 101.0, priceStr: "92.5–114.6 萬（均~101萬）", detail: "雙北最新頂級雙捷共構指標，樓下即 CITYLINK 三重店（2025/12 開幕）。2 房含車總價約 2,727 萬起，單價領跑三重但管理與保值度皆為區域天花板。" },
-          { d: "yonghe",   name: "樺福千金", tag: "捷運共構（距1號口7m）", station: "頂溪站（1 站進北市）", age: "屋齡 ~15 年（2011 完工）", units: "300 戶", priceNum: 87.32, priceStr: "87.32 萬/坪", detail: "永慶近半年實登達 88.4 萬/坪，進北市古亭僅 1 站，小宅出租與轉手皆極搶手，屋齡 15 年仍站穩 87–88 萬大關。" },
-          { d: "yonghe",   name: "美麗永安", tag: "捷運共構・四號公園", station: "永安市場站（中和門牌）", age: "屋齡 19–20 年", units: "366 戶", priceNum: 85.06, priceStr: "85.06 萬/坪", detail: "2026/08 成交達 85.9 萬/坪；門牌屬中和但完全共享永和四號公園生活圈，近 20 年屋齡仍賣到 85 萬，印證永安市場極強保值力。" },
-          { d: "sanchong", name: "冠德美麗台北", tag: "捷運共構", station: "台北橋站（1 站進大橋頭）", age: "屋齡 ~13 年（2013 完工）", units: "502 戶", priceNum: 82.68, priceStr: "82.68 萬/坪", detail: "信義近 3 月均 81.7 萬/坪，規劃 1–3 房 14–32 坪；位處三和夜市與台北橋生活圈，租金投報強但戶數多、進出較熱鬧。" },
-          { d: "zhonghe",  name: "南方之星", tag: "大型共構・⚠️留意用途", station: "南勢角站", age: "屋齡 ~16 年", units: "大型複合社區", priceNum: 77.01, priceStr: "77.01 萬/坪", detail: "信義近半年均 76.5 萬/坪。⚠️ 重大避雷：部分戶別建物謄本登記用途為「一般事務所」，購買前務必確認權狀用途，否則可能影響房貸成數、新青安資格與自住稅率。" },
-          { d: "sanchong", name: "冠德美麗新境", tag: "捷運共構・鄰安芯中心", station: "先嗇宮站", age: "屋齡 ~16 年（2010 完工）", units: "312 戶", priceNum: 73.30, priceStr: "73.30 萬/坪", detail: "最新 2026/09 成交 73.3 萬/坪，公設比約 36%；緊鄰 2026/12/08 剛揭牌的新北第二行政中心「三重安芯中心」，吃公務就業人流題材。" },
-          { d: "zhonghe",  name: "美麗景安", tag: "雙捷共構・CP值王", station: "景安站（中和新蘆＋環狀）", age: "屋齡 18 年", units: "288 戶", priceNum: 70.75, priceStr: "70.75 萬/坪", detail: "信義近 3 月約 74.1 萬/坪；雙捷運交會共構卻只要 7 字頭初，對比頂溪／永安省超過 13–15 萬/坪，是四區 CP 值最高的雙捷共構宅。" },
-          { d: "wanhua",   name: "萬華目前無住宅捷運共構", tag: "對照組：步行 2–4 分", station: "西門／龍山寺／未來萬大線", age: "改看榮耀西門(4年)或聯開", units: "—", priceNum: 104.01, priceStr: "對照 104.01 萬/坪", detail: "西門站與龍山寺站上方目前為商場與行政中心，無住宅共構宅。若要比同級到站便利性，可對照西門步行 2–4 分新大樓「榮耀西門」（4 年，104.01 萬），或等待 2027 年底萬大線 LG03 廈安／LG04 加蚋站聯開案。" }
+          { d: "sanchong", name: "潤泰 CITY PARK", tag: "雙捷共構・CITYLINK", station: "三重站（機捷＋中和新蘆）", age: "屋齡 ~1 年（2025 完工）", units: "434–439 戶", priceNum: 101.0, priceStr: "92.5–114.6 萬（均~101萬）", url: "https://community.yungching.com.tw/list/%E6%96%B0%E5%8C%97%E5%B8%82-%E4%B8%89%E9%87%8D%E5%8D%80_c/%E6%8D%B7%E9%81%8B%E8%B7%AF_kw", urlLabel: "永慶・三重捷運路社區列表（含潤泰CITY PARK）", detail: "雙北最新頂級雙捷共構指標，樓下即 CITYLINK 三重店（2025/12 開幕）。2 房含車總價約 2,727 萬起，單價領跑三重但管理與保值度皆為區域天花板。" },
+          { d: "yonghe",   name: "樺福千金", tag: "捷運共構（距1號口7m）", station: "頂溪站（1 站進北市）", age: "屋齡 ~15 年（2011 完工）", units: "300 戶", priceNum: 87.32, priceStr: "87.32 萬/坪", url: "https://community.yungching.com.tw/building/10922/sale-around", urlLabel: "永慶・樺福千金社區＆周邊行情", detail: "永慶近半年實登達 88.4 萬/坪，進北市古亭僅 1 站，小宅出租與轉手皆極搶手，屋齡 15 年仍站穩 87–88 萬大關。" },
+          { d: "yonghe",   name: "美麗永安", tag: "捷運共構・四號公園", station: "永安市場站（中和門牌）", age: "屋齡 19–20 年", units: "366 戶", priceNum: 85.06, priceStr: "85.06 萬/坪", url: "https://community.yungching.com.tw/building/9841", urlLabel: "永慶・美麗永安社區實登頁", detail: "2026/08 成交達 85.9 萬/坪；門牌屬中和但完全共享永和四號公園生活圈，近 20 年屋齡仍賣到 85 萬，印證永安市場極強保值力。" },
+          { d: "sanchong", name: "冠德美麗台北", tag: "捷運共構", station: "台北橋站（1 站進大橋頭）", age: "屋齡 ~13 年（2013 完工）", units: "502 戶", priceNum: 82.68, priceStr: "82.68 萬/坪", url: "https://community.yungching.com.tw/building/127/price", urlLabel: "永慶・冠德美麗台北實登頁", detail: "信義近 3 月均 81.7 萬/坪，規劃 1–3 房 14–32 坪；位處三和夜市與台北橋生活圈，租金投報強但戶數多、進出較熱鬧。" },
+          { d: "zhonghe",  name: "南方之星", tag: "大型共構・⚠️留意用途", station: "南勢角站", age: "屋齡 ~16 年", units: "大型複合社區", priceNum: 77.01, priceStr: "77.01 萬/坪", url: "https://community.yungching.com.tw/building/10746/price", urlLabel: "永慶・南方之星實登頁", detail: "信義近半年均 76.5 萬/坪。⚠️ 重大避雷：部分戶別建物謄本登記用途為「一般事務所」，購買前務必確認權狀用途，否則可能影響房貸成數、新青安資格與自住稅率。" },
+          { d: "sanchong", name: "冠德美麗新境", tag: "捷運共構・鄰安芯中心", station: "先嗇宮站", age: "屋齡 ~16 年（2010 完工）", units: "312 戶", priceNum: 73.30, priceStr: "73.30 萬/坪", url: "https://community.yungching.com.tw/building/129", urlLabel: "永慶・冠德美麗新境社區頁", detail: "最新 2026/09 成交 73.3 萬/坪，公設比約 36%；緊鄰 2026/12/08 剛揭牌的新北第二行政中心「三重安芯中心」，吃公務就業人流題材。" },
+          { d: "zhonghe",  name: "美麗景安", tag: "雙捷共構・CP值王", station: "景安站（中和新蘆＋環狀）", age: "屋齡 18 年", units: "288 戶", priceNum: 70.75, priceStr: "70.75 萬/坪", url: "https://community.yungching.com.tw/building/9839", urlLabel: "永慶・美麗景安社區實登頁", detail: "信義近 3 月約 74.1 萬/坪；雙捷運交會共構卻只要 7 字頭初，對比頂溪／永安省超過 13–15 萬/坪，是四區 CP 值最高的雙捷共構宅。" },
+          { d: "wanhua",   name: "萬華目前無住宅捷運共構", tag: "對照組：步行 2–4 分", station: "西門／龍山寺／未來萬大線", age: "改看榮耀西門(4年)或聯開", units: "—", priceNum: 104.01, priceStr: "對照 104.01 萬/坪", url: "https://community.yungching.com.tw/building/63108/sale", urlLabel: "永慶・榮耀西門對照頁", detail: "西門站與龍山寺站上方目前為商場與行政中心，無住宅共構宅。若要比同級到站便利性，可對照西門步行 2–4 分新大樓「榮耀西門」（4 年，104.01 萬），或等待 2027 年底萬大線 LG03 廈安／LG04 加蚋站聯開案。" }
         ]
       },
       y0_5: {
         note: "嚴選 2026 實登 0–5 年「新成屋」與「預售指標案」，明確標註預售 vs 新成屋避免混淆（預售單價通常反映 2028–2030 交屋預期）。",
         items: [
-          { d: "wanhua",   name: "ASTER ONE", tag: "預售（2027/12 完工）", station: "西門站生活圈", age: "預售屋", units: "西門指標", priceNum: 139.63, priceStr: "139.63 萬/坪", detail: "創萬華預售天價代表，主打西門核心＋台北雙星題材；論壇普遍認為開價突破 130–140 萬後，容易面臨與大安／中正中古屋跨區比價抗性。" },
-          { d: "zhonghe",  name: "漢皇方圓", tag: "預售・四號公園", station: "永安市場站生活圈", age: "預售屋", units: "四號公園指標", priceNum: 120.58, priceStr: "120.58 萬/坪", detail: "中和四號公園第一排稀有基地創區內新高價，顯示雙和「公園＋捷運」頂級新案已站上 120 萬門檻。" },
-          { d: "yonghe",   name: "頂溪大苑", tag: "預售・頂溪指標", station: "頂溪站生活圈", age: "預售屋", units: "頂溪核心", priceNum: 110.10, priceStr: "110.10 萬/坪", detail: "頂溪站新案站穩 110 萬大關，與隔一站北市古亭中古價差縮小，考驗自住買盤追價意願。" },
-          { d: "wanhua",   name: "榮耀西門", tag: "新成屋（4 年）", station: "西門站步行 2–4 分", age: "屋齡 4 年", units: "167 戶", priceNum: 104.01, priceStr: "104.01 萬/坪", detail: "萬華最接近「類共構」距離的新成屋實登基準，穩站百萬大關，驗證西門小宅新大樓剛性行情。" },
-          { d: "yonghe",   name: "漢皇 River Sky", tag: "預售・大陳單元 6", station: "永和水岸／未來萬大線", age: "預售（估 2029–2030 完工）", units: "大陳大型都更", priceNum: 92.17, priceStr: "92.17 萬/坪", detail: "永和大陳公辦都更單元 6 指標大案（2025/11 已動工），開賣即站 9 字頭，未來隨單元 7、單元 1 陸續推案將重塑西永和水岸天際線。" },
-          { d: "wanhua",   name: "大理 ONE", tag: "新成／近龍山寺", station: "龍山寺站生活圈", age: "0–5 年新大樓", units: "龍山寺指標", priceNum: 83.72, priceStr: "83.72 萬/坪", detail: "較西門新屋便宜超過 20 萬/坪，享北市門牌與板南線機能，但看房須實地走訪夜間周邊街區環境。" },
-          { d: "sanchong", name: "都廳大院 2", tag: "預售・千戶大案", station: "先嗇宮站（安芯中心旁）", age: "預售屋", units: "1,550 筆實登", priceNum: 80.87, priceStr: "80.87 萬/坪", detail: "緊鄰 2026/12 啟用的新北第二行政中心；優勢是重劃寬路與捷運零距離，風險則是千戶大型社區未來交屋期可能出現投資客轉售賣壓。" },
-          { d: "yonghe",   name: "漢皇盛世", tag: "新成屋（2 年）", station: "永安市場／中正路生活圈", age: "屋齡 2 年（2023 底完工）", units: "473 戶", priceNum: 80.03, priceStr: "80.03 萬/坪", detail: "2 房實登約 81.8 萬/坪；永和罕見大型新成屋社區，對比頂溪預售 110 萬便宜近 30 萬/坪，性價比突出。" },
-          { d: "zhonghe",  name: "大同新紀元", tag: "預售・萬大線連城錦和", station: "LG07 連城錦和站旁", age: "預售屋", units: "萬大線指標", priceNum: 78.29, priceStr: "78.29 萬/坪", detail: "卡位 2027 年底萬大線一期完工題材的指標預售案，7 字頭尾入手近捷運新屋，吸引不少雙和科技園區自住客。" },
-          { d: "sanchong", name: "市政官邸 3 號", tag: "預售・二重左岸", station: "二重左岸／先嗇宮圈", age: "預售屋", units: "左岸新案", priceNum: 78.04, priceStr: "78.04 萬/坪", detail: "二重左岸新案站穩 78 萬，街廓整齊且近大都會公園，但區域餐飲商圈與公車密度仍在補齊中。" },
-          { d: "zhonghe",  name: "太陽帝國", tag: "新成屋（4.5 年・SC鋼骨）", station: "南勢角站步行 3 分", age: "屋齡 4.5 年（2022 完工）", units: "607 戶", priceNum: 75.70, priceStr: "75.70 萬/坪", detail: "近半年實登落於 73.2–73.8 萬/坪；36 層 SC 鋼骨地標且步行 3 分即達南勢角站，是中和 5 年內近捷運最扎實的參考錨點之一。" },
-          { d: "sanchong", name: "國泰和河", tag: "新成屋（2 年・非捷運圈）", station: "仁義重劃區（開車族向）", age: "屋齡 2 年（2024 完工）", units: "品牌指標", priceNum: 71.72, priceStr: "71.72 萬（近一年 76.9 萬）", detail: "國泰建設品牌力強、重劃區街廓優美，但距離捷運站超過步行 15 分鐘範圍，較適合仰賴重陽橋／國道 1 號的開車族。" },
-          { d: "zhonghe",  name: "景安文匯", tag: "0–5 年新大樓", station: "景安／南勢角間", age: "0–5 年", units: "中和捷運沿線", priceNum: 64.04, priceStr: "64.04 萬/坪", detail: "少數仍在 6 字頭中段的新大樓實登案例，凸顯中和同一條捷運線上因基地位置與建商品牌不同，單價落差可達 15–20 萬。" }
+          { d: "wanhua",   name: "ASTER ONE", tag: "預售（2027/12 完工）", station: "西門站生活圈", age: "預售屋", units: "西門指標", priceNum: 139.63, priceStr: "139.63 萬/坪", url: "https://www.leju.com.tw/map/region?mode=price&city=A&area=A108&sid=10293", urlLabel: "樂居・西門生活圈實登頁", detail: "創萬華預售天價代表，主打西門核心＋台北雙星題材；論壇普遍認為開價突破 130–140 萬後，容易面臨與大安／中正中古屋跨區比價抗性。" },
+          { d: "zhonghe",  name: "漢皇方圓", tag: "預售・四號公園", station: "永安市場站生活圈", age: "預售屋", units: "四號公園指標", priceNum: 120.58, priceStr: "120.58 萬/坪", url: "https://www.leju.com.tw/map/region?mode=price&city=F&area=F234&sid=10955", urlLabel: "樂居・四號公園生活圈實登頁", detail: "中和四號公園第一排稀有基地創區內新高價，顯示雙和「公園＋捷運」頂級新案已站上 120 萬門檻。" },
+          { d: "yonghe",   name: "頂溪大苑", tag: "預售・頂溪指標", station: "頂溪站生活圈", age: "預售屋", units: "頂溪核心", priceNum: 110.10, priceStr: "110.10 萬/坪", url: "https://www.leju.com.tw/map/region?mode=price&city=F&area=F234&sid=10953", urlLabel: "樂居・頂溪生活圈實登頁", detail: "頂溪站新案站穩 110 萬大關，與隔一站北市古亭中古價差縮小，考驗自住買盤追價意願。" },
+          { d: "wanhua",   name: "榮耀西門", tag: "新成屋（4 年）", station: "西門站步行 2–4 分", age: "屋齡 4 年", units: "167 戶", priceNum: 104.01, priceStr: "104.01 萬/坪", url: "https://community.yungching.com.tw/building/63108/sale", urlLabel: "永慶・榮耀西門待售＆行情頁", detail: "萬華最接近「類共構」距離的新成屋實登基準，穩站百萬大關，驗證西門小宅新大樓剛性行情。" },
+          { d: "yonghe",   name: "漢皇 River Sky", tag: "預售・大陳單元 6", station: "永和水岸／未來萬大線", age: "預售（估 2029–2030 完工）", units: "大陳大型都更", priceNum: 92.17, priceStr: "92.17 萬/坪", url: "https://www.uro.ntpc.gov.tw/News/Detail/d9d7d6c0-c079-40e6-8421-e31db2ea77e8", urlLabel: "新北都更處・大陳公辦都更進度", detail: "永和大陳公辦都更單元 6 指標大案（2025/11 已動工），開賣即站 9 字頭，未來隨單元 7、單元 1 陸續推案將重塑西永和水岸天際線。" },
+          { d: "wanhua",   name: "大理 ONE", tag: "新成／近龍山寺", station: "龍山寺站生活圈", age: "0–5 年新大樓", units: "龍山寺指標", priceNum: 83.72, priceStr: "83.72 萬/坪", url: "https://www.leju.com.tw/map/region?mode=price&city=A&area=A108&sid=10294", urlLabel: "樂居・龍山寺生活圈實登頁", detail: "較西門新屋便宜超過 20 萬/坪，享北市門牌與板南線機能，但看房須實地走訪夜間周邊街區環境。" },
+          { d: "sanchong", name: "都廳大院 2", tag: "預售・千戶大案", station: "先嗇宮站（安芯中心旁）", age: "預售屋", units: "1,550 筆實登", priceNum: 80.87, priceStr: "80.87 萬/坪", url: "https://www.leju.com.tw/map/region?mode=price&city=F&area=F241&sid=11343", urlLabel: "樂居・先嗇宮生活圈實登頁", detail: "緊鄰 2026/12 啟用的新北第二行政中心；優勢是重劃寬路與捷運零距離，風險則是千戶大型社區未來交屋期可能出現投資客轉售賣壓。" },
+          { d: "yonghe",   name: "漢皇盛世", tag: "新成屋（2 年）", station: "永安市場／中正路生活圈", age: "屋齡 2 年（2023 底完工）", units: "473 戶", priceNum: 80.03, priceStr: "80.03 萬/坪", url: "https://community.yungching.com.tw/building/51911/faq", urlLabel: "永慶・漢皇盛世社區資料頁", detail: "2 房實登約 81.8 萬/坪；永和罕見大型新成屋社區，對比頂溪預售 110 萬便宜近 30 萬/坪，性價比突出。" },
+          { d: "zhonghe",  name: "大同新紀元", tag: "預售・萬大線連城錦和", station: "LG07 連城錦和站旁", age: "預售屋", units: "萬大線指標", priceNum: 78.29, priceStr: "78.29 萬/坪", url: "https://www.leju.com.tw/map/region?mode=price&city=F&area=F235&sid=11172", urlLabel: "樂居・中和市區生活圈實登頁", detail: "卡位 2027 年底萬大線一期完工題材的指標預售案，7 字頭尾入手近捷運新屋，吸引不少雙和科技園區自住客。" },
+          { d: "sanchong", name: "市政官邸 3 號", tag: "預售・二重左岸", station: "二重左岸／先嗇宮圈", age: "預售屋", units: "左岸新案", priceNum: 78.04, priceStr: "78.04 萬/坪", url: "https://www.leju.com.tw/map/region?mode=price&city=F&area=F241&sid=10476", urlLabel: "樂居・二重左岸實登頁", detail: "二重左岸新案站穩 78 萬，街廓整齊且近大都會公園，但區域餐飲商圈與公車密度仍在補齊中。" },
+          { d: "zhonghe",  name: "太陽帝國", tag: "新成屋（4.5 年・SC鋼骨）", station: "南勢角站步行 3 分", age: "屋齡 4.5 年（2022 完工）", units: "607 戶", priceNum: 75.70, priceStr: "75.70 萬/坪", url: "https://community.yungching.com.tw/building/27831", urlLabel: "永慶・太陽帝國社區實登頁", detail: "近半年實登落於 73.2–73.8 萬/坪；36 層 SC 鋼骨地標且步行 3 分即達南勢角站，是中和 5 年內近捷運最扎實的參考錨點之一。" },
+          { d: "sanchong", name: "國泰和河", tag: "新成屋（2 年・非捷運圈）", station: "仁義重劃區（開車族向）", age: "屋齡 2 年（2024 完工）", units: "品牌指標", priceNum: 71.72, priceStr: "71.72 萬（近一年 76.9 萬）", url: "https://www.leju.com.tw/map/region?mode=price&city=F&area=F241&sid=10996", urlLabel: "樂居・三重站圈對照實登頁", detail: "國泰建設品牌力強、重劃區街廓優美，但距離捷運站超過步行 15 分鐘範圍，較適合仰賴重陽橋／國道 1 號的開車族。" },
+          { d: "zhonghe",  name: "景安文匯", tag: "0–5 年新大樓", station: "景安／南勢角間", age: "0–5 年", units: "中和捷運沿線", priceNum: 64.04, priceStr: "64.04 萬/坪", url: "https://www.leju.com.tw/map/region?mode=price&city=F&area=F235&sid=10948", urlLabel: "樂居・景安生活圈實登頁", detail: "少數仍在 6 字頭中段的新大樓實登案例，凸顯中和同一條捷運線上因基地位置與建商品牌不同，單價落差可達 15–20 萬。" }
         ]
       },
       y5_10: {
         note: "自住客公認「CP 值甜蜜點」！避開預售高溢價與交屋折舊斷層，同時保留較新公設與耐震法規；五大核心捷運站 5–10 年均價全收斂在 73–77 萬/坪。",
         items: [
-          { d: "wanhua",   name: "全坤威峰", tag: "低公設 28%・西門指標", station: "西門站生活圈（貴陽街）", age: "屋齡 ~9 年（2017 底完工）", units: "382 戶", priceNum: 91.55, priceStr: "91.55 萬/坪", detail: "北市稀有 28% 低公設比＋優質社區管理，比西門 0–5 年新案便宜 12–48 萬/坪，實坪效益高，是西門自住指名度最高的輕屋齡名宅。" },
-          { d: "yonghe",   name: "勝開大地", tag: "大陳單元 2 首發", station: "永和水岸／近萬大線 LG05", age: "屋齡 6 年（2020 完工）", units: "大陳已完工社區", priceNum: 90.39, priceStr: "90.39 萬/坪", detail: "大陳公辦都更首個完工示範社區，直接受惠後續單元 3/6/7 聯動升級與 2027 年底萬大線永平國小站通車，價格已站穩 9 字頭。" },
-          { d: "zhonghe",  name: "冠德美境／大境", tag: "景安站步行 2–3 分", station: "景安站雙捷核心", age: "屋齡 ~8 年（2018 完工）", units: "205 戶", priceNum: 84.85, priceStr: "84.85 萬/坪", detail: "冠德品牌＋景安雙捷步行 2–3 分鐘黃金條件，單價領先景安 5–10 年均價（74.85 萬）約 10 萬，證明「品牌＋近站」在中和同樣高度抗跌。" },
-          { d: "wanhua",   name: "潤泰萬花園", tag: "南萬華・卡位萬大線", station: "青年公園／近 LG04 加蚋", age: "5–10 年輕屋齡", units: "潤泰品牌", priceNum: 83.81, priceStr: "83.81 萬/坪", detail: "潤泰精工＋青年公園萬坪綠地，2027 年底萬大線通車後將正式終結南萬華無捷運時代，自住氛圍遠比西門單純寧靜。" },
-          { d: "wanhua",   name: "台北晶麒", tag: "西門輕屋齡入門王", station: "西門／龍山寺間（康定路）", age: "屋齡 10 年（2016 完工）", units: "686 戶", priceNum: 76.75, priceStr: "76.75 萬/坪", detail: "2 房含車約 1,888–2,100 萬，單價竟然與三重站／頂溪 5–10 年均價（76 萬）打平！但社區達 686 戶且投資租客比例較高，看房須挑選高樓層與安靜棟別。" },
-          { d: "sanchong", name: "市政官邸 1 號（＆三重站圈對照）", tag: "二重左岸輕屋齡", station: "二重左岸／三重站圈", age: "5–10 年輕屋齡", units: "重劃社區", priceNum: 70.41, priceStr: "70.41 萬（三重站圈均 76.78 萬）", detail: "比二重左岸 0–5 年預售（78 萬）省近 8 萬/坪；若拉到三重站正核心 5–10 年均價約 76.78 萬/坪，相較三重站新屋（94.35 萬）直接省下 17.6 萬/坪！" },
-          { d: "sanchong", name: "新美齊 The Top", tag: "三重輕屋齡品牌宅", station: "三重區", age: "5–10 年輕屋齡", units: "品牌社區", priceNum: 68.08, priceStr: "68.08 萬/坪", detail: "貼近三重全區 5–10 年均價（69.54 萬/坪），若能接受略離雙捷核心的區位，用 6 字頭尾即可買到品牌輕屋齡電梯宅。" }
+          { d: "wanhua",   name: "全坤威峰", tag: "低公設 28%・西門指標", station: "西門站生活圈（貴陽街）", age: "屋齡 ~9 年（2017 底完工）", units: "382 戶", priceNum: 91.55, priceStr: "91.55 萬/坪", url: "https://community.yungching.com.tw/building/43035/price", urlLabel: "永慶・全坤威峰實登頁", detail: "北市稀有 28% 低公設比＋優質社區管理，比西門 0–5 年新案便宜 12–48 萬/坪，實坪效益高，是西門自住指名度最高的輕屋齡名宅。" },
+          { d: "yonghe",   name: "勝開大地", tag: "大陳單元 2 首發", station: "永和水岸／近萬大線 LG05", age: "屋齡 6 年（2020 完工）", units: "大陳已完工社區", priceNum: 90.39, priceStr: "90.39 萬/坪", url: "https://community.yungching.com.tw/building/44105/price", urlLabel: "永慶・勝開大地實登頁", detail: "大陳公辦都更首個完工示範社區，直接受惠後續單元 3/6/7 聯動升級與 2027 年底萬大線永平國小站通車，價格已站穩 9 字頭。" },
+          { d: "zhonghe",  name: "冠德美境／大境", tag: "景安站步行 2–3 分", station: "景安站雙捷核心", age: "屋齡 ~8 年（2018 完工）", units: "205 戶", priceNum: 84.85, priceStr: "84.85 萬/坪", url: "https://community.yungching.com.tw/building/44721/sale-around", urlLabel: "永慶・冠德美境社區頁", detail: "冠德品牌＋景安雙捷步行 2–3 分鐘黃金條件，單價領先景安 5–10 年均價（74.85 萬）約 10 萬，證明「品牌＋近站」在中和同樣高度抗跌。" },
+          { d: "wanhua",   name: "潤泰萬花園", tag: "南萬華・卡位萬大線", station: "青年公園／近 LG04 加蚋", age: "屋齡 ~10.6 年", units: "潤泰品牌", priceNum: 83.81, priceStr: "83.81 萬/坪", url: "https://community.yungching.com.tw/building/27096/price", urlLabel: "永慶・潤泰萬花園實登頁", detail: "潤泰精工＋青年公園萬坪綠地，2027 年底萬大線通車後將正式終結南萬華無捷運時代，自住氛圍遠比西門單純寧靜。" },
+          { d: "wanhua",   name: "台北晶麒", tag: "西門輕屋齡入門王", station: "西門／龍山寺間（康定路）", age: "屋齡 10.4 年（2016 完工）", units: "686 戶", priceNum: 76.75, priceStr: "76.75 萬/坪", url: "https://community.yungching.com.tw/building/42306/price", urlLabel: "永慶・台北晶麒 285 筆實登頁", detail: "2026/08 實登 22.85 坪 2 房總價 1,830 萬（80.1 萬/坪），2 房含車約 1,888–2,100 萬，單價幾乎與三重站／頂溪 5–10 年打平！但社區達 686 戶且租客比例較高，看房須挑高樓層安靜棟別。" },
+          { d: "sanchong", name: "市政官邸 1 號（＆三重站圈對照）", tag: "二重左岸輕屋齡", station: "二重左岸／三重站圈", age: "5–10 年輕屋齡", units: "重劃社區", priceNum: 70.41, priceStr: "70.41 萬（三重站圈均 76.78 萬）", url: "https://www.leju.com.tw/map/region?mode=price&city=F&area=F241&sid=10476", urlLabel: "樂居・二重左岸實登頁", detail: "比二重左岸 0–5 年預售（78 萬）省近 8 萬/坪；若拉到三重站正核心 5–10 年均價約 76.78 萬/坪，相較三重站新屋（94.35 萬）直接省下 17.6 萬/坪！" },
+          { d: "sanchong", name: "新美齊 The Top", tag: "三重輕屋齡品牌宅", station: "三重區", age: "5–10 年輕屋齡", units: "品牌社區", priceNum: 68.08, priceStr: "68.08 萬/坪", url: "https://www.leju.com.tw/map/region?mode=price&city=F&area=F241&sid=10996", urlLabel: "樂居・三重站圈實登頁", detail: "貼近三重全區 5–10 年均價（69.54 萬/坪），若能接受略離雙捷核心的區位，用 6 字頭尾即可買到品牌輕屋齡電梯宅。" }
         ]
       },
       y10_25: {
         note: "嚴格鎖定「屋齡 10–25 年（實測 14.8–20.7 年）」近捷運成熟純電梯社區（永慶 2026 實登，明確排除 >25 年老大樓）——精準補齊官方 10–20 與 20–25 年甜蜜實坪帶！",
         items: [
-          { d: "yonghe",   name: "時尚頂溪", tag: "19.6 年・頂溪抗跌王", station: "頂溪站（文化路）", age: "屋齡 19.6 年", units: "頂溪成熟社區", priceNum: 84.1, priceStr: "84.1 萬/坪", detail: "永慶近兩年實登均價 84.1 萬/坪（2 房小宅實登 83.3 萬），近 20 年屋齡仍站穩 8 字頭中段，印證頂溪 1 站進古亭的頂級保值力。" },
-          { d: "wanhua",   name: "阿曼 TiT", tag: "14.8 年・⚠️住商混合", station: "西門站（西寧南路）", age: "屋齡 14.8 年", units: "140 戶（大陸工程）", priceNum: 81.5, priceStr: "81.5 萬/坪", detail: "大陸工程營造，近兩年實登均價 81.5 萬/坪，對比西門 0–5 年新屋省逾 25 萬/坪。⚠️ 避雷：屬商四住商混合，樓下為商場且部分戶別登記為一般事務所，看房務必查明權狀用途與管委會規範。" },
-          { d: "wanhua",   name: "潤泰萬囍", tag: "15.5 年・南萬華萬大線", station: "近 LG04 加蚋站（319m）", age: "屋齡 15.5 年", units: "168 戶（飯店式管理）", priceNum: 77.1, priceStr: "77.1 萬/坪", detail: "位德昌街、步行約 4 分鐘抵 2027 年底完工之萬大線加蚋站；潤泰精工＋泳池＋已預留電動車充電管線，近兩年均 77.1 萬/坪，純住氛圍遠優於西門核心。" },
-          { d: "sanchong", name: "雙捷金鑽", tag: "15.7 年・純住宅 30% 公設", station: "三重站（新生街）", age: "屋齡 15.7 年", units: "75 戶純住宅", priceNum: 67.3, priceStr: "67.3 萬/坪", detail: "永慶近兩年均 67.3 萬/坪，2026/07 最新 2 房 24.99 坪實登總價 1,656 萬（66.3 萬/坪）！公設比約 30%，對比同站 0–5 年新屋（94.4 萬）直接省下近 27 萬/坪。" },
-          { d: "zhonghe",  name: "景安香榭", tag: "16.8 年・景安純住宅", station: "景安站（雙捷生活圈）", age: "屋齡 16.8 年", units: "26 戶純住宅", priceNum: 66.6, priceStr: "66.6 萬/坪", detail: "戶數單純的 26 戶純住宅，近兩年均 66.6 萬/坪，2026/09 最新 2 房含車實登 66.7 萬/坪；緊貼景安 10–20 年實價基準，比景安新屋省逾 16 萬/坪。" },
-          { d: "yonghe",   name: "微風 VILLA", tag: "15.0 年・永安×萬大雙享", station: "永安市場／未來永平國小", age: "屋齡 15.0 年", units: "114 戶純住宅", priceNum: 64.9, priceStr: "64.9 萬/坪", detail: "近兩年均 64.9 萬/坪（2 房實登 62.2 萬），是永和罕見 6 字頭中段就能入手的 15 年純住宅電梯大樓，同時受惠 2027 年底萬大線 LG05 永平國小站。" },
-          { d: "zhonghe",  name: "捷韻", tag: "19.6 年・景安南勢角雙站", station: "景安＆南勢角步行皆 6 分", age: "屋齡 19.6 年", units: "74 戶純住宅", priceNum: 63.9, priceStr: "63.9 萬/坪", detail: "位中和南山路，步行至景安站或南勢角站皆僅約 6 分鐘，最新實登 63.9 萬/坪；74 戶單純社區，是中和 20 年內雙站親民純電梯代表。" },
-          { d: "sanchong", name: "麗緻花園大廈", tag: "20.7 年・25% 超低公設", station: "三重站（重新路四段）", age: "屋齡 20.7 年", units: "418 戶大型社區", priceNum: 59.3, priceStr: "59.3 萬/坪", detail: "精準落在「20–25 年區間」的代表實登！近一年均價僅 59.3 萬/坪且享罕見 25% 超低公設比（實坪空間完勝新屋），是預算鎖定 5–6 字頭又堅持近捷運電梯 2 房的強勢選擇。" }
+          { d: "yonghe",   name: "時尚頂溪", tag: "19.6 年・頂溪抗跌王", station: "頂溪站（文化路）", age: "屋齡 19.6 年", units: "頂溪成熟社區", priceNum: 84.1, priceStr: "84.1 萬/坪", url: "https://community.yungching.com.tw/building/10533", urlLabel: "永慶・時尚頂溪社區實登頁", detail: "永慶近兩年實登均價 84.1 萬/坪（2 房小宅實登 83.3 萬），近 20 年屋齡仍站穩 8 字頭中段，印證頂溪 1 站進古亭的頂級保值力。" },
+          { d: "wanhua",   name: "阿曼 TiT", tag: "14.8 年・⚠️住商混合", station: "西門站（西寧南路）", age: "屋齡 14.8 年", units: "140 戶（大陸工程）", priceNum: 81.5, priceStr: "81.5 萬/坪", url: "https://community.yungching.com.tw/building/26765/detail", urlLabel: "永慶・阿曼 TiT 社區詳細頁", detail: "大陸工程營造，近兩年實登均價 81.5 萬/坪，對比西門 0–5 年新屋省逾 25 萬/坪。⚠️ 避雷：屬商四住商混合，樓下為商場且部分戶別登記為一般事務所，看房務必查明權狀用途與管委會規範。" },
+          { d: "wanhua",   name: "潤泰萬囍", tag: "15.5 年・南萬華萬大線", station: "近 LG04 加蚋站（319m）", age: "屋齡 15.5 年", units: "168 戶（飯店式管理）", priceNum: 77.1, priceStr: "77.1 萬/坪", url: "https://community.yungching.com.tw/building/10310/faq", urlLabel: "永慶・潤泰萬囍社區資料頁", detail: "位德昌街、步行約 4 分鐘抵 2027 年底完工之萬大線加蚋站；潤泰精工＋泳池＋已預留電動車充電管線，近兩年均 77.1 萬/坪，純住氛圍遠優於西門核心。" },
+          { d: "sanchong", name: "雙捷金鑽", tag: "15.7 年・純住宅 30% 公設", station: "三重站（新生街）", age: "屋齡 15.7 年", units: "75 戶純住宅", priceNum: 67.3, priceStr: "67.3 萬/坪", url: "https://community.yungching.com.tw/building/211/price", urlLabel: "永慶・雙捷金鑽實登頁（含 1,656 萬 2 房）", detail: "永慶近兩年均 67.3 萬/坪，2026/07 最新 2 房 24.99 坪實登總價 1,656 萬（66.3 萬/坪）！公設比約 30%，對比同站 0–5 年新屋（94.4 萬）直接省下近 27 萬/坪。" },
+          { d: "zhonghe",  name: "景安香榭", tag: "16.8 年・景安純住宅", station: "景安站（雙捷生活圈）", age: "屋齡 16.8 年", units: "26 戶純住宅", priceNum: 66.6, priceStr: "66.6 萬/坪", url: "https://community.yungching.com.tw/building/28956", urlLabel: "永慶・景安香榭社區實登頁", detail: "戶數單純的 26 戶純住宅，近兩年均 66.6 萬/坪，2026/09 最新 2 房含車實登 66.7 萬/坪；緊貼景安 10–20 年實價基準，比景安新屋省逾 16 萬/坪。" },
+          { d: "yonghe",   name: "微風 VILLA", tag: "15.0 年・永安×萬大雙享", station: "永安市場／未來永平國小", age: "屋齡 15.0 年", units: "114 戶純住宅", priceNum: 64.9, priceStr: "64.9 萬/坪", url: "https://community.yungching.com.tw/building/10594/detail", urlLabel: "永慶・微風 VILLA 社區詳細頁", detail: "近兩年均 64.9 萬/坪（2 房實登 62.2 萬，22–24 坪約 1,400–1,560 萬），是永和罕見 6 字頭中段就能入手的 15 年純住宅電梯大樓，同時受惠 2027 年底萬大線 LG05 永平國小站。" },
+          { d: "zhonghe",  name: "捷韻", tag: "19.6 年・景安南勢角雙站", station: "景安＆南勢角步行皆 6 分", age: "屋齡 19.6 年", units: "74 戶純住宅", priceNum: 63.9, priceStr: "63.9 萬/坪", url: "https://community.yungching.com.tw/building/43598", urlLabel: "永慶・捷韻社區實登頁", detail: "位中和南山路，步行至景安站或南勢角站皆僅約 6 分鐘，最新實登 63.9 萬/坪（22–24 坪約 1,406–1,534 萬）；74 戶單純社區，是中和 20 年內雙站親民純電梯代表。" },
+          { d: "sanchong", name: "麗緻花園大廈", tag: "20.7 年・25% 公設・⚠️留意用途", station: "三重站（重新路四段）", age: "屋齡 20.7 年", units: "418 戶大型社區", priceNum: 59.3, priceStr: "59.3 萬/坪", url: "https://community.yungching.com.tw/building/216/price", urlLabel: "永慶・麗緻花園大廈實登頁", detail: "精準落在「20–25 年區間」的代表實登！近一年均價僅 59.3 萬/坪且享罕見 25% 超低公設比（實坪空間完勝新屋）。⚠️ 避雷：社區部分戶別主要用途登記為「商業用」，簽約前務必查明權狀用途以免影響貸款成數與自住稅率。" }
         ]
       }
     };
@@ -3034,8 +3299,11 @@
       document.getElementById("tierList").innerHTML = items.map(it => {
         const dm = DIST_META[it.d];
         const pct = Math.min(100, (it.priceNum / maxP) * 100);
+        const linkHtml = it.url
+          ? `<div class="src-link-row"><a class="src-pill" href="${it.url}" target="_blank" rel="noopener">🔗 ${it.urlLabel || "查看社區實登頁"} ↗</a></div>`
+          : "";
         return `
-          <button type="button" class="tier-item" style="--t-color:${dm.color}">
+          <div role="button" tabindex="0" class="tier-item" style="--t-color:${dm.color}">
             <div class="tier-top">
               <div class="tier-name">
                 <span class="badge" style="background:${dm.color}1A;color:${dm.color};">${dm.name}</span>
@@ -3046,18 +3314,27 @@
             </div>
             <div class="tier-meta">
               <span>🚇 ${it.station}｜${it.age}${it.units !== "—" ? "｜" + it.units : ""}</span>
-              <span style="color:var(--accent);font-weight:700;">點看行情＆避雷 ▾</span>
+              <span style="color:var(--accent);font-weight:700;">點看行情＆實登連結 ▾</span>
             </div>
             <div class="bar-track" style="height:6px;margin-top:8px;">
               <div class="bar-fill" style="width:${pct.toFixed(1)}%;background:${dm.color};"></div>
             </div>
-            <div class="tier-detail">${it.detail}</div>
-          </button>
+            <div class="tier-detail">${it.detail}${linkHtml}</div>
+          </div>
         `;
       }).join("");
 
       document.querySelectorAll("#tierList .tier-item").forEach(btn => {
-        btn.addEventListener("click", () => btn.classList.toggle("open"));
+        btn.addEventListener("click", e => {
+          if (e.target.closest("a")) return;
+          btn.classList.toggle("open");
+        });
+        btn.addEventListener("keydown", e => {
+          if ((e.key === "Enter" || e.key === " ") && !e.target.closest("a")) {
+            e.preventDefault();
+            btn.classList.toggle("open");
+          }
+        });
       });
     }
 
