@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>雙北三大熱區去雜訊報告｜捷運15分純兩房房價＆每坪租金・行人vs汽車交通體檢</title>
-  <meta name="description" content="鎖定三重、中和、永和、萬華（西門）捷運步行15分鐘內純兩房，排除套房與大坪數干擾，精算房價、月租、每坪月租與投報率，並結合行人 vs 汽機車交通體檢與治安正規化數據。" />
+  <title>雙北三大熱區去雜訊報告｜同條件分級比價・捷運15分兩房・未來展望</title>
+  <meta name="description" content="三重、中和、永和、萬華（西門）深度比價：拆解全區與核心捷運圈屋齡折舊曲線、捷運共構宅與10年內指標社區實登比價、捷運15分鐘兩房租金投報、行人vs汽機車交通體檢，以及2026-2033政府建設與論壇展望。" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="雙北熱區體檢｜捷運15分純兩房房價＆每坪租金・交通評比" />
-  <meta property="og:description" content="排除套房與大坪數干擾！三重・中和・永和・西門萬華 16 個捷運站兩房買價、月租、每坪租金與投報率實測，加上行人 vs 汽機車交通＆治安去雜訊圖表。" />
+  <meta property="og:title" content="雙北熱區體檢 V3｜同屋齡＆共構宅比價・捷運兩房・2026→2033未來展望" />
+  <meta property="og:description" content="破解單一均價失真！三重・中和・永和・西門萬華同屋齡價格曲線、共構宅 vs 10年內新屋實登清單、16站兩房租金投報，加上政府重大建設進度與PTT/Dcard/M01多空展望。" />
   <meta property="og:image" content="https://niuricky-git.github.io/taipei-living-report/og-cover.jpg" />
   <meta property="og:image:width" content="1280" />
   <meta property="og:image:height" content="720" />
@@ -744,6 +744,144 @@
       line-height: 1.7;
     }
     .hidden { display: none !important; }
+
+    /* V3: Tiers & Future Outlook */
+    .tier-item {
+      width: 100%;
+      text-align: left;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--t-color, var(--accent));
+      border-radius: 12px;
+      padding: 12px 14px;
+      margin-bottom: 9px;
+      cursor: pointer;
+      font-family: inherit;
+      transition: border-color .15s ease, box-shadow .15s ease;
+    }
+    .tier-item:hover { border-color: var(--border-strong); box-shadow: var(--shadow); }
+    .tier-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .tier-name {
+      font-size: 14.5px;
+      font-weight: 800;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .tier-price {
+      font-size: 15.5px;
+      font-weight: 900;
+      color: var(--t-color, var(--ink));
+      white-space: nowrap;
+    }
+    .tier-meta {
+      margin-top: 4px;
+      font-size: 12.5px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .tier-detail {
+      display: none;
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px dashed var(--border-strong);
+      font-size: 13px;
+      color: var(--ink-2);
+      line-height: 1.65;
+    }
+    .tier-item.open .tier-detail { display: block; }
+
+    .timeline-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 9px;
+      margin: 12px 0 16px;
+    }
+    .tl-card {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 10px 11px;
+      font-size: 12.5px;
+      line-height: 1.5;
+    }
+    .tl-yr {
+      font-weight: 900;
+      font-size: 12px;
+      color: var(--accent);
+      margin-bottom: 3px;
+      letter-spacing: .02em;
+    }
+    .outlook-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      margin-top: 12px;
+    }
+    @media (min-width: 720px) {
+      .outlook-grid { grid-template-columns: 1fr 1fr; }
+    }
+    .outlook-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--o-color, var(--accent));
+      border-radius: 14px;
+      padding: 14px 15px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .outlook-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+    }
+    .outlook-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 13px;
+      color: var(--ink-2);
+    }
+    .outlook-list li { line-height: 1.55; }
+    .forum-box {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+      background: var(--surface-soft);
+      border-radius: 10px;
+      padding: 10px 11px;
+      font-size: 12.5px;
+      line-height: 1.55;
+    }
+    .status-pill {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 1px 7px;
+      border-radius: 999px;
+      margin-right: 4px;
+      vertical-align: 1px;
+    }
+    .st-done { background: var(--good-bg); color: var(--good); }
+    .st-wip { background: var(--accent-soft); color: var(--accent); }
+    .st-risk { background: var(--warn-bg); color: var(--warn); }
   </style>
 </head>
 <body>
@@ -753,6 +891,7 @@
     <div class="top-nav-inner">
       <a class="nav-pill active" href="#overview">總覽雷達</a>
       <a class="nav-pill" href="#housing">🚇 捷運15分兩房</a>
+      <a class="nav-pill" href="#tiers-outlook">🔮 同條件比價＆展望</a>
       <a class="nav-pill" href="#traffic">交通：行人 vs 汽車</a>
       <a class="nav-pill" href="#safety">治安與社經</a>
       <a class="nav-pill" href="#decision">租買怎麼選</a>
@@ -768,14 +907,17 @@
         <img src="og-cover.jpg" alt="雙北淡水河與新店溪跨河捷運生活圈插畫" />
       </div>
       <div class="hero-body">
-        <div class="eyebrow">V2 升級｜捷運步行 ≤15 分鐘・純兩房精算＋交通實測</div>
-        <h1>三重・中永和・西門（萬華）<br />捷運 15 分鐘兩房與居住體檢</h1>
+        <div class="eyebrow">V3 升級｜同屋齡＆共構宅比價・捷運15分兩房・2026→2033展望</div>
+        <h1>三重・中永和・西門（萬華）<br />同條件比價、捷運兩房與未來展望</h1>
         <p class="hero-sub">
-          <strong>全面排除套房、大坪數與無捷運邊緣宅干擾！</strong>以「捷運站 800–1,000m（步行 ≤15 分鐘）・純兩房」統一口徑精算買價、整層月租、<strong>每坪月租金</strong>與投報率，並整合行人 vs 汽機車交通體檢與治安正規化數據。
+          <strong>全面破解單一均價失真！</strong>依「全區 vs 核心捷運圈同屋齡曲線」、「捷運共構宅（0 分鐘）」、「10 年內新屋／輕屋齡」分級實登比價，同步整合捷運 15 分鐘純兩房每坪租金、行人 vs 汽機車交通體檢，以及 <strong>2026/12 最新政府建設＆論壇多空展望</strong>。
         </p>
         <div class="hero-actions">
-          <a class="btn btn-dark" href="#housing" style="text-decoration:none;">
-            <span>🚇</span> 直看捷運 15 分鐘兩房精算
+          <a class="btn btn-dark" href="#tiers-outlook" style="text-decoration:none;">
+            <span>🔮</span> 直看同屋齡比價＆未來展望
+          </a>
+          <a class="btn" href="#housing" style="text-decoration:none;">
+            <span>🚇</span> 捷運 15 分鐘兩房精算
           </a>
           <button class="btn btn-primary" id="btnCopyLine" type="button">
             <span>💬</span> 複製 LINE 分享文案
@@ -785,8 +927,8 @@
           </button>
         </div>
         <div class="hero-meta">
-          <span>🚇 口徑控制：捷運步行 ≤15 分鐘（800–1,000m）・純 2 房（支援 22/25/28 坪試算）</span>
-          <span>📊 更新基準：2025 全年～2026/12/18 實登與 591 行情</span>
+          <span>🏢 同條件分級：全區＆核心站屋齡曲線・7 大捷運共構宅・19 指標 10 年內社區</span>
+          <span>📊 更新基準：2026/12/18 樂居／實登／政府進度與 PTT・Dcard・M01 盤點</span>
         </div>
       </div>
     </header>
@@ -1158,6 +1300,117 @@
           <div id="subDistrictChart"></div>
         </div>
       </details>
+    </section>
+
+    <!-- SECTION 3B: APPLES-TO-APPLES PRICE TIERS & 2026-2033 OUTLOOK -->
+    <section class="section" id="tiers-outlook">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">03B / APPLES-TO-APPLES &amp; 2026→2033 OUTLOOK</div>
+          <h2 class="section-title">🔮 同條件分級比價（共構／10 年內）＆未來展望</h2>
+        </div>
+        <div class="section-hint">破除單一均價失真・樂居同口徑＋2026/12 實登</div>
+      </div>
+
+      <!-- Card 1: Same-Age Price Slope SVG -->
+      <div class="card">
+        <div class="card-title">
+          <span>圖表 7B｜同屋齡折舊斜率曲線（住宅大樓扣車位，萬/坪）</span>
+          <div class="seg-bar" id="ageScopeBar">
+            <button class="seg-btn active" data-scope="district" type="button">🏙️ 全區同屋齡</button>
+            <button class="seg-btn" data-scope="mrt" type="button">🚇 核心捷運圈</button>
+          </div>
+        </div>
+        <p class="card-desc" id="ageSlopeDesc">
+          把「屋齡」鎖在同一起跑線後，均值假象瞬間消失！點下方線段或標籤高亮相對應區域：
+        </p>
+        <div class="chip-row" id="ageSlopeLegend" style="margin-bottom:10px;"></div>
+        <div class="svg-wrap" style="display:flex;justify-content:center;">
+          <svg id="ageSlopeSvg" class="chart-svg" viewBox="0 0 560 295" style="max-width:640px;" role="img" aria-label="同屋齡房價折舊斜率圖"></svg>
+        </div>
+        <div class="callout" id="ageSlopeInsight"></div>
+
+        <details class="acc" style="margin-top:12px;">
+          <summary>
+            <span>📋 展開「全區 vs 核心 7 大捷運圈」各屋齡段精確單價表（樂居 2026/12）</span>
+            <span class="acc-arrow">點擊展開</span>
+          </summary>
+          <div class="acc-body">
+            <div class="table-wrap">
+              <table class="data-table num" id="ageSlopeTable"></table>
+            </div>
+          </div>
+        </details>
+      </div>
+
+      <!-- Card 2: Tiered Real Transaction Comparable Benchmarks -->
+      <div class="card">
+        <div class="card-title">
+          <span>圖表 7C｜同級產品實戰比價清單（點擊社區展開 2 房行情與避雷點）</span>
+          <span class="badge b-good">2026 實登核對</span>
+        </div>
+        <div class="seg-bar" id="tierTabBar" style="margin-top:10px;width:100%;">
+          <button class="seg-btn active" data-tier="codev" type="button">🚇 捷運共構宅（0 分鐘）</button>
+          <button class="seg-btn" data-tier="y0_5" type="button">✨ 0–5 年新成＆預售</button>
+          <button class="seg-btn" data-tier="y5_10" type="button">💎 5–10 年輕屋齡甜蜜帶</button>
+        </div>
+        <div class="chip-row" id="tierDistBar" style="margin-top:10px;">
+          <button type="button" class="chip active" data-td="all">全部四區</button>
+          <button type="button" class="chip" data-td="sanchong"><span class="dot" style="background:#0F766E"></span>三重</button>
+          <button type="button" class="chip" data-td="zhonghe"><span class="dot" style="background:#D97706"></span>中和</button>
+          <button type="button" class="chip" data-td="yonghe"><span class="dot" style="background:#4338CA"></span>永和</button>
+          <button type="button" class="chip" data-td="wanhua"><span class="dot" style="background:#C2410C"></span>萬華</button>
+        </div>
+        <p class="card-desc" id="tierNote" style="margin-top:8px;"></p>
+        <div id="tierList"></div>
+      </div>
+
+      <!-- Card 3: Government Mega-Projects (2026/12) + Forum Consensus -->
+      <div class="card">
+        <div class="card-title">
+          <span>🔮 政府重大建設進度（截至 2026/12）× 各大論壇多空展望</span>
+          <span class="badge b-neutral">PTT・Dcard・Mobile01</span>
+        </div>
+        <p class="card-desc">
+          核對雙北捷運局、都更處與中央核定進度（2026 年 12 月最新節點），並交叉整理 PTT <code>home-sale</code>、Dcard 購屋版與 Mobile01 實戰多空攻防：
+        </p>
+
+        <!-- Cross-District Milestone Timeline -->
+        <div class="timeline-strip">
+          <div class="tl-card">
+            <div class="tl-yr">✅ 2025/12 – 2026/10</div>
+            <strong>三重 CITYLINK 開幕</strong>（2025/12/20）<br />
+            <strong>永和大陳單元 7 拆除</strong>（2026/09/19）<br />
+            <strong>中和光復線報交通部</strong>（2026/09）<br />
+            <strong>新艋舺公園啟用</strong>（2026/10/17）
+          </div>
+          <div class="tl-card">
+            <div class="tl-yr">✅ 2026/12 最新揭牌</div>
+            <strong>新北第二行政中心「三重安芯中心」</strong>（2026/12/08 啟用）<br />
+            <strong>北環段 Y22 站 113 億</strong>聯開簽約
+          </div>
+          <div class="tl-card">
+            <div class="tl-yr">🚧 2027 年底（關鍵年）</div>
+            <strong>萬大線一期完工</strong>（進度 &gt;95%）：打通南萬華 LG03/04、永和 LG05、中和 LG06–08
+          </div>
+          <div class="tl-card">
+            <div class="tl-yr">🔭 2028 – 2033 兌現期</div>
+            <strong>台北雙星</strong>（2027 底–2028 完工／2029 營運）<br />
+            <strong>大陳單元 6＆明日台北埕</strong>（2029–2030）<br />
+            <strong>環狀線北環段</strong>（估 2033）
+          </div>
+        </div>
+
+        <div class="chip-row" id="outlookDistBar">
+          <button type="button" class="chip active" data-od="all">四區並列對照</button>
+          <button type="button" class="chip" data-od="sanchong"><span class="dot" style="background:#0F766E"></span>三重區</button>
+          <button type="button" class="chip" data-od="zhonghe"><span class="dot" style="background:#D97706"></span>中和區</button>
+          <button type="button" class="chip" data-od="yonghe"><span class="dot" style="background:#4338CA"></span>永和區</button>
+          <button type="button" class="chip" data-od="wanhua"><span class="dot" style="background:#C2410C"></span>萬華區</button>
+        </div>
+
+        <div class="outlook-grid" id="outlookCards"></div>
+      </div>
     </section>
 
     <!-- SECTION 4: SAFETY & SOCIOECONOMIC -->
@@ -2255,14 +2508,15 @@
     document.getElementById("btnCopyLine").addEventListener("click", async () => {
       const url = window.location.href;
       const text =
-        "🚇 雙北三大熱區去雜訊報告（三重・中永和・西門萬華｜捷運步行15分鐘・純兩房版）\n" +
-        "✔ 排除套房＆大坪數干擾：16 站點兩房買價、月租、每坪租金＆投報率即時切換\n" +
-        "✔ 交通雙視角體檢：🚶 行人＆捷運 vs 🚗 汽機車事故＆TomTom 塞車實測\n" +
-        "✔ 2025 治安正規化＋人口換血數據＋28 項官方總表\n" +
+        "🔮 雙北三大熱區去雜訊報告 V3（三重・中永和・西門萬華｜同條件比價＆未來展望）\n" +
+        "✔ 破解均價失真：全區＆核心捷運圈同屋齡曲線、7 大共構宅 vs 10 年內新屋實登比價\n" +
+        "✔ 捷運 15 分鐘純兩房：16 站點買價、月租、每坪租金＆投報率即時切換\n" +
+        "✔ 2026/12 政府建設進度（安芯中心・萬大線・大陳都更・雙子星）× 論壇多空展望\n" +
+        "✔ 交通雙視角（行人 vs 汽機）＋2025 治安正規化總表\n" +
         "直接點開看互動圖表 👇\n" + url;
       try {
         await navigator.clipboard.writeText(text);
-        showToast("✅ 已複製 LINE 分享文案，可直接貼到群組！");
+        showToast("✅ 已複製 V3 LINE 分享文案，可直接貼到群組！");
       } catch {
         const ta = document.createElement("textarea");
         ta.value = text;
@@ -2281,9 +2535,9 @@
         c.classList.toggle("open", allExpanded);
         c.querySelector(".d-chevron").textContent = allExpanded ? "收合 ▴" : "點看細項 ▾";
       });
-      document.querySelectorAll(".t-row-btn").forEach(b => b.classList.toggle("open", allExpanded));
+      document.querySelectorAll(".t-row-btn, .tier-item").forEach(b => b.classList.toggle("open", allExpanded));
       document.querySelectorAll("details.acc").forEach(d => { d.open = allExpanded; });
-      showToast(allExpanded ? "📂 已展開所有區域細項與總表" : "📁 已收合細項回到精簡模式");
+      showToast(allExpanded ? "📂 已展開所有細項、比價筆記與總表" : "📁 已收合細項回到精簡模式");
     });
 
     // Active nav highlight on scroll
@@ -2312,14 +2566,12 @@
         const xMap = p => 64 + ((p - minX) / (maxX - minX)) * 366;
         const yMap = r => 228 - ((r - minY) / (maxY - minY)) * 198;
 
-        // 2.0% gross yield diagonal: rentPerPing = unitPrice * (50 / 3)
         const k2 = 50 / 3;
         const pStart = Math.max(minX, minY / k2);
         const yStart = pStart * k2;
         const pEnd = Math.min(maxX, maxY / k2);
         const yEnd = pEnd * k2;
 
-        // Shaded area above 2.0% line inside plot box
         const polyPts = [
           `${xMap(minX).toFixed(1)},${yMap(maxY).toFixed(1)}`,
           `${xMap(pEnd).toFixed(1)},${yMap(yEnd).toFixed(1)}`,
@@ -2335,7 +2587,6 @@
           <text x="422" y="218" text-anchor="end" font-size="11" fill="#94A3B8">低投報區（租比買划算）</text>
         `;
 
-        // Grid & ticks
         const xTicks = curMrtType === "elev" ? [70, 90, 110, 130, 150] : [60, 80, 100, 120, 140];
         xTicks.forEach(p => {
           const x = xMap(p);
@@ -2354,7 +2605,6 @@
           <text x="16" y="130" text-anchor="middle" font-size="12" font-weight="700" fill="#334155" transform="rotate(-90 16 130)">每坪月租金（元/坪，${curMrtPing}坪）</text>
         `;
 
-        // Explicit label placement offsets to guarantee zero overlap across all ping/type combos
         const labelCfg = {
           wanhua:   { dx: 15, dy: -2,  anchor: "start", line: false },
           sanchong: { dx: 18, dy: -14, anchor: "start", line: true  },
@@ -2460,6 +2710,398 @@
       }
     }
 
+    /* ==================== V3: APPLES-TO-APPLES AGE CURVE ==================== */
+    const AGE_CURVES = {
+      district: {
+        labels: ["0–5年", "5–10年", "10–20年", "20–30年", "30–40年"],
+        minY: 42, maxY: 112, ticks: [50, 65, 80, 95, 110],
+        defaultInsight: "<strong>去失真震撼結論：</strong>把屋齡固定在 <strong>0–5 年（79.2 vs 79.6 萬）</strong>與 <strong>5–10 年（69.5 vs 69.8 萬）</strong>後，<strong>三重與中和全區幾乎零價差！</strong>過去以為三重貴，純粹是重劃區新交屋占比拉高了全區均價；而 30–40 年老大樓反而是萬華（62.7 萬）與永和（59.0 萬）最抗跌。",
+        series: [
+          { id: "wanhua",   name: "萬華全區", color: "#C2410C", dash: "",    vals: [103.43, 79.09, 79.16, 68.29, 62.66], note: "0–5 年受西門新案拉高破百（103.4 萬），但 5–20 年穩守 79 萬、30–40 年仍有 62.7 萬，北市門牌底盤最厚。" },
+          { id: "yonghe",   name: "永和全區", color: "#4338CA", dash: "",    vals: [91.29,  81.37, 74.91, 66.17, 58.96], note: "全齡段穩居新北第一！0–5 年（91.3 萬）到 10–20 年（74.9 萬）折舊平緩，屋主惜售抗跌度最高。" },
+          { id: "zhonghe",  name: "中和全區", color: "#D97706", dash: "6 3", vals: [79.55,  69.75, 63.16, 56.30, 51.12], note: "0–5 年（79.6 萬）與 5–10 年（69.8 萬）與三重完全重疊，但 30–40 年老屋（51.1 萬）比三重抗跌近 4 萬/坪。" },
+          { id: "sanchong", name: "三重全區", color: "#0F766E", dash: "",    vals: [79.24,  69.54, 63.43, 55.70, 47.24], note: "0–5 年（79.2 萬）到 30–40 年（47.2 萬）落差高達 32 萬/坪，新舊屋齡價差為四區最陡，買新與買舊體驗天壤之別。" }
+        ]
+      },
+      mrt: {
+        labels: ["0–5年", "5–10年", "10–20年", "20–30年"],
+        minY: 52, maxY: 114, ticks: [60, 75, 90, 105],
+        defaultInsight: "<strong>核心站點關鍵發現：</strong>在 <strong>5–10 年輕屋齡</strong>，新北五大核心站點竟全數收斂在 <strong>73.1–76.8 萬/坪</strong>（三重站 76.8、頂溪 76.1、中和市區 75.5、景安 74.9、永安市場 73.1），僅西門（86.8 萬）貴約 10 萬北市門牌；而三重站 0–5 年（94.4）到 10–20 年（66.3）斷層高達 <strong>-28.1 萬/坪</strong>！",
+        series: [
+          { id: "ximen",   name: "西門圈",   color: "#C2410C", dash: "",    vals: [107.20, 86.80, 82.78, 74.28], note: "0–5 年 107.2 萬領跑，但 5–10 年回落至 86.8 萬、10–20 年仍守 82.8 萬，跨屋齡支撐強。" },
+          { id: "sc_mrt",  name: "三重站",   color: "#0F766E", dash: "",    vals: [94.35,  76.78, 66.27, 59.81], note: "雙捷＋CITYLINK 把 0–5 年推上 94.4 萬，但 10–20 年只要 66.3 萬，折舊斜率 -28.1 萬為全場最陡！" },
+          { id: "dingxi",  name: "頂溪圈",   color: "#4338CA", dash: "",    vals: [92.55,  76.06, 77.41, 67.60], note: "10–20 年（77.4 萬）甚至微高於 5–10 年（76.1 萬），因近捷運黃金指標中古屋極度稀有惜售。" },
+          { id: "zh_city", name: "中和市區", color: "#D97706", dash: "",    vals: [85.84,  75.49, 65.45, 57.28], note: "中和站（環狀＋未來萬大雙捷）0–5 年已站上 85.8 萬，5–10 年 75.5 萬緊貼三重與頂溪。" },
+          { id: "jingan",  name: "景安圈",   color: "#B45309", dash: "5 3", vals: [83.02,  74.85, 69.02, 61.88], note: "雙捷轉乘穩定盤，10–20 年（69.0 萬）比三重站＆中和市區高約 3 萬，自住換手流動性最穩。" },
+          { id: "yongan",  name: "永安市場", color: "#6366F1", dash: "5 3", vals: [79.70,  73.13, 71.26, 68.02], note: "斜率最平緩（0–5 到 20–30 年僅差 11.7 萬！），四號公園＋中和新蘆線讓老大樓保值度極強。" }
+        ]
+      }
+    };
+
+    let curAgeScope = "district";
+    let hiAgeId = null;
+
+    function renderAgeSlope() {
+      const cfg = AGE_CURVES[curAgeScope];
+      const svg = document.getElementById("ageSlopeSvg");
+      const legend = document.getElementById("ageSlopeLegend");
+      const insight = document.getElementById("ageSlopeInsight");
+
+      // Legend chips
+      legend.innerHTML = cfg.series.map(s => {
+        const active = hiAgeId === s.id;
+        return `<button type="button" class="chip ${active ? 'active' : ''}" data-aid="${s.id}"><span class="dot" style="background:${s.color}"></span>${s.name}</button>`;
+      }).join("") + (hiAgeId ? `<button type="button" class="chip" data-aid="">顯示全部</button>` : "");
+
+      legend.querySelectorAll(".chip").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const id = btn.dataset.aid;
+          hiAgeId = (id === "" || hiAgeId === id) ? null : id;
+          renderAgeSlope();
+        });
+      });
+
+      const left = 58, right = 432, top = 26, bottom = 236;
+      const n = cfg.labels.length;
+      const xPos = i => left + (i / (n - 1)) * (right - left);
+      const yPos = v => bottom - ((v - cfg.minY) / (cfg.maxY - cfg.minY)) * (bottom - top);
+
+      let html = `<rect x="${left}" y="${top}" width="${right - left}" height="${bottom - top}" rx="10" fill="#FCFBF8" stroke="#E6E1D6" />`;
+
+      // Highlight 5-10yr convergence band in MRT mode
+      if (curAgeScope === "mrt") {
+        const cx = xPos(1);
+        html += `<rect x="${(cx - 24).toFixed(1)}" y="${yPos(79).toFixed(1)}" width="48" height="${(yPos(71) - yPos(79)).toFixed(1)}" rx="8" fill="#DCFCE7" fill-opacity="0.7" stroke="#15803D" stroke-dasharray="3 2" />`;
+        html += `<text x="${cx.toFixed(1)}" y="${(yPos(79) - 6).toFixed(1)}" text-anchor="middle" font-size="12" font-weight="800" fill="#15803D">5站收斂73–77萬</text>`;
+      }
+
+      // Horizontal grid & Y ticks
+      cfg.ticks.forEach(t => {
+        const y = yPos(t);
+        html += `<line x1="${left}" y1="${y.toFixed(1)}" x2="${right}" y2="${y.toFixed(1)}" stroke="#E2E8F0" stroke-opacity="0.7" />`;
+        html += `<text x="${left - 8}" y="${(y + 4).toFixed(1)}" text-anchor="end" font-size="12" fill="#64748B">${t}萬</text>`;
+      });
+
+      // Vertical grid & X ticks
+      cfg.labels.forEach((lbl, i) => {
+        const x = xPos(i);
+        html += `<line x1="${x.toFixed(1)}" y1="${top}" x2="${x.toFixed(1)}" y2="${bottom}" stroke="#E2E8F0" stroke-dasharray="3 3" stroke-opacity="0.7" />`;
+        html += `<text x="${x.toFixed(1)}" y="${bottom + 20}" text-anchor="middle" font-size="12" font-weight="700" fill="#334155">${lbl}</text>`;
+      });
+      html += `<text x="${((left + right) / 2).toFixed(1)}" y="280" text-anchor="middle" font-size="12" font-weight="700" fill="#64748B">屋齡區間（住宅大樓扣車位，樂居 2026/12）</text>`;
+
+      // Compute collision-free right-edge label Y positions
+      const endLabels = cfg.series.map(s => ({
+        s,
+        rawY: yPos(s.vals[s.vals.length - 1]),
+        y: yPos(s.vals[s.vals.length - 1])
+      })).sort((a, b) => a.rawY - b.rawY);
+
+      const minGap = 17;
+      for (let pass = 0; pass < 4; pass++) {
+        for (let i = 1; i < endLabels.length; i++) {
+          if (endLabels[i].y - endLabels[i - 1].y < minGap) {
+            const diff = minGap - (endLabels[i].y - endLabels[i - 1].y);
+            endLabels[i - 1].y -= diff * 0.45;
+            endLabels[i].y += diff * 0.55;
+          }
+        }
+      }
+      endLabels.forEach(item => {
+        item.y = Math.max(top + 10, Math.min(bottom - 4, item.y));
+      });
+      const labelYMap = Object.fromEntries(endLabels.map(x => [x.s.id, x.y]));
+
+      // Draw lines (non-highlighted first, highlighted on top)
+      const ordered = [...cfg.series].sort((a, b) => (a.id === hiAgeId ? 1 : b.id === hiAgeId ? -1 : 0));
+      ordered.forEach(s => {
+        const dim = hiAgeId && hiAgeId !== s.id;
+        const opacity = dim ? 0.22 : 1;
+        const sw = hiAgeId === s.id ? 3.4 : 2.5;
+        const pts = s.vals.map((v, i) => `${xPos(i).toFixed(1)},${yPos(v).toFixed(1)}`).join(" ");
+        const lastX = xPos(n - 1);
+        const lastY = yPos(s.vals[n - 1]);
+        const ly = labelYMap[s.id];
+
+        html += `<g class="age-line" data-aid="${s.id}" style="cursor:pointer;opacity:${opacity};">`;
+        html += `<polyline points="${pts}" fill="none" stroke="${s.color}" stroke-width="${sw}" ${s.dash ? `stroke-dasharray="${s.dash}"` : ""} stroke-linejoin="round" stroke-linecap="round" />`;
+        s.vals.forEach((v, i) => {
+          const cx = xPos(i), cy = yPos(v);
+          html += `<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${hiAgeId === s.id ? 4.8 : 3.8}" fill="#FFFFFF" stroke="${s.color}" stroke-width="2.2" />`;
+          if (hiAgeId === s.id) {
+            html += `<text x="${cx.toFixed(1)}" y="${(cy - 9).toFixed(1)}" text-anchor="middle" font-size="12" font-weight="800" fill="${s.color}">${v.toFixed(1)}</text>`;
+          }
+        });
+        html += `<line x1="${(lastX + 4).toFixed(1)}" y1="${lastY.toFixed(1)}" x2="${(lastX + 12).toFixed(1)}" y2="${ly.toFixed(1)}" stroke="${s.color}" stroke-width="1" stroke-opacity="0.65" />`;
+        html += `<text x="${(lastX + 15).toFixed(1)}" y="${(ly + 4).toFixed(1)}" font-size="12" font-weight="800" fill="${s.color}">${s.name} ${s.vals[n - 1].toFixed(1)}</text>`;
+        html += `</g>`;
+      });
+
+      svg.innerHTML = html;
+      svg.querySelectorAll(".age-line").forEach(el => {
+        el.addEventListener("click", () => {
+          const id = el.dataset.aid;
+          hiAgeId = hiAgeId === id ? null : id;
+          renderAgeSlope();
+        });
+      });
+
+      if (hiAgeId) {
+        const s = cfg.series.find(x => x.id === hiAgeId);
+        const drop0to20 = (s.vals[2] - s.vals[0]).toFixed(1);
+        const breakdown = cfg.labels.map((l, i) => `${l} <strong>${s.vals[i].toFixed(2)}萬</strong>`).join(" → ");
+        insight.innerHTML = `<strong>📍 ${s.name}各屋齡均價：</strong>${breakdown}（0–5→10–20年差 <strong>${drop0to20} 萬/坪</strong>）。<br />${s.note}`;
+      } else {
+        insight.innerHTML = cfg.defaultInsight;
+      }
+
+      // Render complete comparison table (both district + 7 MRT circles)
+      const tbl = document.getElementById("ageSlopeTable");
+      if (!tbl.dataset.built) {
+        tbl.dataset.built = "1";
+        const rows = [
+          { group: "🏙️ 全區住宅大樓（樂居 2026/12，扣除車位與公寓）" },
+          ["三重全區", "79.24", "69.54", "63.43", "55.70", "47.24", "-15.8 萬"],
+          ["中和全區", "79.55", "69.75", "63.16", "56.30", "51.12", "-16.4 萬"],
+          ["永和全區", "91.29", "81.37", "74.91", "66.17", "58.96", "-16.4 萬"],
+          ["萬華全區", "103.43", "79.09", "79.16", "68.29", "62.66", "-24.3 萬"],
+          ["中正區（北市對照）", "154.06", "—", "—", "—", "—", "參考錨點"],
+          { group: "🚇 核心 7 大捷運圈同屋齡對比（萬/坪）" },
+          ["萬華・西門圈", "107.20", "86.80", "82.78", "74.28", "—", "-24.4 萬"],
+          ["三重・三重站圈", "94.35", "76.78", "66.27", "59.81", "—", "-28.1 萬（最陡）"],
+          ["三重・二重左岸", "75.20", "58.73", "—", "—", "—", "重劃新屋為主"],
+          ["永和・頂溪圈", "92.55", "76.06", "77.41", "67.60", "—", "-15.1 萬（最抗跌）"],
+          ["永和・永安市場圈", "79.70", "73.13", "71.26", "68.02", "—", "-8.4 萬（最平緩）"],
+          ["中和・中和市區", "85.84", "75.49", "65.45", "57.28", "—", "-20.4 萬"],
+          ["中和・景安圈", "83.02", "74.85", "69.02", "61.88", "—", "-14.0 萬"]
+        ];
+        tbl.innerHTML = `
+          <thead>
+            <tr>
+              <th>區域／生活圈</th><th>0–5年</th><th>5–10年</th><th>10–20年</th><th>20–30年</th><th>30–40年</th><th>0–5→10–20落差</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${rows.map(r => r.group
+              ? `<tr class="group-row"><td colspan="7">${r.group}</td></tr>`
+              : `<tr>${r.map((c, i) => `<td>${i === 0 ? c : (c === "—" ? "—" : (i < 6 ? c + "萬" : c))}</td>`).join("")}</tr>`
+            ).join("")}
+          </tbody>
+        `;
+      }
+    }
+
+    document.getElementById("ageScopeBar").addEventListener("click", e => {
+      const btn = e.target.closest(".seg-btn");
+      if (!btn) return;
+      document.querySelectorAll("#ageScopeBar .seg-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      curAgeScope = btn.dataset.scope;
+      hiAgeId = null;
+      renderAgeSlope();
+    });
+
+    /* ==================== V3: COMPARABLE COMMUNITY TIERS ==================== */
+    const DIST_META = {
+      sanchong: { name: "三重", color: "#0F766E" },
+      zhonghe:  { name: "中和", color: "#D97706" },
+      yonghe:   { name: "永和", color: "#4338CA" },
+      wanhua:   { name: "萬華", color: "#C2410C" }
+    };
+
+    const TIER_DATA = {
+      codev: {
+        note: "鎖定「出站即到家（0 分鐘）」捷運共構宅！注意各棟屋齡差高達 19 年（潤泰 CITY PARK 1 年 vs 美麗永安 20 年），且萬華目前無住宅型捷運共構宅，另列 2–4 分鐘對照組。",
+        items: [
+          { d: "sanchong", name: "潤泰 CITY PARK", tag: "雙捷共構・CITYLINK", station: "三重站（機捷＋中和新蘆）", age: "屋齡 ~1 年（2025 完工）", units: "434–439 戶", priceNum: 101.0, priceStr: "92.5–114.6 萬（均~101萬）", detail: "雙北最新頂級雙捷共構指標，樓下即 CITYLINK 三重店（2025/12 開幕）。2 房含車總價約 2,727 萬起，單價領跑三重但管理與保值度皆為區域天花板。" },
+          { d: "yonghe",   name: "樺福千金", tag: "捷運共構（距1號口7m）", station: "頂溪站（1 站進北市）", age: "屋齡 ~15 年（2011 完工）", units: "300 戶", priceNum: 87.32, priceStr: "87.32 萬/坪", detail: "永慶近半年實登達 88.4 萬/坪，進北市古亭僅 1 站，小宅出租與轉手皆極搶手，屋齡 15 年仍站穩 87–88 萬大關。" },
+          { d: "yonghe",   name: "美麗永安", tag: "捷運共構・四號公園", station: "永安市場站（中和門牌）", age: "屋齡 19–20 年", units: "366 戶", priceNum: 85.06, priceStr: "85.06 萬/坪", detail: "2026/08 成交達 85.9 萬/坪；門牌屬中和但完全共享永和四號公園生活圈，近 20 年屋齡仍賣到 85 萬，印證永安市場極強保值力。" },
+          { d: "sanchong", name: "冠德美麗台北", tag: "捷運共構", station: "台北橋站（1 站進大橋頭）", age: "屋齡 ~13 年（2013 完工）", units: "502 戶", priceNum: 82.68, priceStr: "82.68 萬/坪", detail: "信義近 3 月均 81.7 萬/坪，規劃 1–3 房 14–32 坪；位處三和夜市與台北橋生活圈，租金投報強但戶數多、進出較熱鬧。" },
+          { d: "zhonghe",  name: "南方之星", tag: "大型共構・⚠️留意用途", station: "南勢角站", age: "屋齡 ~16 年", units: "大型複合社區", priceNum: 77.01, priceStr: "77.01 萬/坪", detail: "信義近半年均 76.5 萬/坪。⚠️ 重大避雷：部分戶別建物謄本登記用途為「一般事務所」，購買前務必確認權狀用途，否則可能影響房貸成數、新青安資格與自住稅率。" },
+          { d: "sanchong", name: "冠德美麗新境", tag: "捷運共構・鄰安芯中心", station: "先嗇宮站", age: "屋齡 ~16 年（2010 完工）", units: "312 戶", priceNum: 73.30, priceStr: "73.30 萬/坪", detail: "最新 2026/09 成交 73.3 萬/坪，公設比約 36%；緊鄰 2026/12/08 剛揭牌的新北第二行政中心「三重安芯中心」，吃公務就業人流題材。" },
+          { d: "zhonghe",  name: "美麗景安", tag: "雙捷共構・CP值王", station: "景安站（中和新蘆＋環狀）", age: "屋齡 18 年", units: "288 戶", priceNum: 70.75, priceStr: "70.75 萬/坪", detail: "信義近 3 月約 74.1 萬/坪；雙捷運交會共構卻只要 7 字頭初，對比頂溪／永安省超過 13–15 萬/坪，是四區 CP 值最高的雙捷共構宅。" },
+          { d: "wanhua",   name: "萬華目前無住宅捷運共構", tag: "對照組：步行 2–4 分", station: "西門／龍山寺／未來萬大線", age: "改看榮耀西門(4年)或聯開", units: "—", priceNum: 104.01, priceStr: "對照 104.01 萬/坪", detail: "西門站與龍山寺站上方目前為商場與行政中心，無住宅共構宅。若要比同級到站便利性，可對照西門步行 2–4 分新大樓「榮耀西門」（4 年，104.01 萬），或等待 2027 年底萬大線 LG03 廈安／LG04 加蚋站聯開案。" }
+        ]
+      },
+      y0_5: {
+        note: "嚴選 2026 實登 0–5 年「新成屋」與「預售指標案」，明確標註預售 vs 新成屋避免混淆（預售單價通常反映 2028–2030 交屋預期）。",
+        items: [
+          { d: "wanhua",   name: "ASTER ONE", tag: "預售（2027/12 完工）", station: "西門站生活圈", age: "預售屋", units: "西門指標", priceNum: 139.63, priceStr: "139.63 萬/坪", detail: "創萬華預售天價代表，主打西門核心＋台北雙星題材；論壇普遍認為開價突破 130–140 萬後，容易面臨與大安／中正中古屋跨區比價抗性。" },
+          { d: "zhonghe",  name: "漢皇方圓", tag: "預售・四號公園", station: "永安市場站生活圈", age: "預售屋", units: "四號公園指標", priceNum: 120.58, priceStr: "120.58 萬/坪", detail: "中和四號公園第一排稀有基地創區內新高價，顯示雙和「公園＋捷運」頂級新案已站上 120 萬門檻。" },
+          { d: "yonghe",   name: "頂溪大苑", tag: "預售・頂溪指標", station: "頂溪站生活圈", age: "預售屋", units: "頂溪核心", priceNum: 110.10, priceStr: "110.10 萬/坪", detail: "頂溪站新案站穩 110 萬大關，與隔一站北市古亭中古價差縮小，考驗自住買盤追價意願。" },
+          { d: "wanhua",   name: "榮耀西門", tag: "新成屋（4 年）", station: "西門站步行 2–4 分", age: "屋齡 4 年", units: "167 戶", priceNum: 104.01, priceStr: "104.01 萬/坪", detail: "萬華最接近「類共構」距離的新成屋實登基準，穩站百萬大關，驗證西門小宅新大樓剛性行情。" },
+          { d: "yonghe",   name: "漢皇 River Sky", tag: "預售・大陳單元 6", station: "永和水岸／未來萬大線", age: "預售（估 2029–2030 完工）", units: "大陳大型都更", priceNum: 92.17, priceStr: "92.17 萬/坪", detail: "永和大陳公辦都更單元 6 指標大案（2025/11 已動工），開賣即站 9 字頭，未來隨單元 7、單元 1 陸續推案將重塑西永和水岸天際線。" },
+          { d: "wanhua",   name: "大理 ONE", tag: "新成／近龍山寺", station: "龍山寺站生活圈", age: "0–5 年新大樓", units: "龍山寺指標", priceNum: 83.72, priceStr: "83.72 萬/坪", detail: "較西門新屋便宜超過 20 萬/坪，享北市門牌與板南線機能，但看房須實地走訪夜間周邊街區環境。" },
+          { d: "sanchong", name: "都廳大院 2", tag: "預售・千戶大案", station: "先嗇宮站（安芯中心旁）", age: "預售屋", units: "1,550 筆實登", priceNum: 80.87, priceStr: "80.87 萬/坪", detail: "緊鄰 2026/12 啟用的新北第二行政中心；優勢是重劃寬路與捷運零距離，風險則是千戶大型社區未來交屋期可能出現投資客轉售賣壓。" },
+          { d: "yonghe",   name: "漢皇盛世", tag: "新成屋（2 年）", station: "永安市場／中正路生活圈", age: "屋齡 2 年（2023 底完工）", units: "473 戶", priceNum: 80.03, priceStr: "80.03 萬/坪", detail: "2 房實登約 81.8 萬/坪；永和罕見大型新成屋社區，對比頂溪預售 110 萬便宜近 30 萬/坪，性價比突出。" },
+          { d: "zhonghe",  name: "大同新紀元", tag: "預售・萬大線連城錦和", station: "LG07 連城錦和站旁", age: "預售屋", units: "萬大線指標", priceNum: 78.29, priceStr: "78.29 萬/坪", detail: "卡位 2027 年底萬大線一期完工題材的指標預售案，7 字頭尾入手近捷運新屋，吸引不少雙和科技園區自住客。" },
+          { d: "sanchong", name: "市政官邸 3 號", tag: "預售・二重左岸", station: "二重左岸／先嗇宮圈", age: "預售屋", units: "左岸新案", priceNum: 78.04, priceStr: "78.04 萬/坪", detail: "二重左岸新案站穩 78 萬，街廓整齊且近大都會公園，但區域餐飲商圈與公車密度仍在補齊中。" },
+          { d: "zhonghe",  name: "太陽帝國", tag: "新成屋（4.5 年・SC鋼骨）", station: "南勢角站步行 3 分", age: "屋齡 4.5 年（2022 完工）", units: "607 戶", priceNum: 75.70, priceStr: "75.70 萬/坪", detail: "近半年實登落於 73.2–73.8 萬/坪；36 層 SC 鋼骨地標且步行 3 分即達南勢角站，是中和 5 年內近捷運最扎實的參考錨點之一。" },
+          { d: "sanchong", name: "國泰和河", tag: "新成屋（2 年・非捷運圈）", station: "仁義重劃區（開車族向）", age: "屋齡 2 年（2024 完工）", units: "品牌指標", priceNum: 71.72, priceStr: "71.72 萬（近一年 76.9 萬）", detail: "國泰建設品牌力強、重劃區街廓優美，但距離捷運站超過步行 15 分鐘範圍，較適合仰賴重陽橋／國道 1 號的開車族。" },
+          { d: "zhonghe",  name: "景安文匯", tag: "0–5 年新大樓", station: "景安／南勢角間", age: "0–5 年", units: "中和捷運沿線", priceNum: 64.04, priceStr: "64.04 萬/坪", detail: "少數仍在 6 字頭中段的新大樓實登案例，凸顯中和同一條捷運線上因基地位置與建商品牌不同，單價落差可達 15–20 萬。" }
+        ]
+      },
+      y5_10: {
+        note: "自住客公認「CP 值甜蜜點」！避開預售高溢價與交屋折舊斷層，同時保留較新公設與耐震法規；五大核心捷運站 5–10 年均價全收斂在 73–77 萬/坪。",
+        items: [
+          { d: "wanhua",   name: "全坤威峰", tag: "低公設 28%・西門指標", station: "西門站生活圈（貴陽街）", age: "屋齡 ~9 年（2017 底完工）", units: "382 戶", priceNum: 91.55, priceStr: "91.55 萬/坪", detail: "北市稀有 28% 低公設比＋優質社區管理，比西門 0–5 年新案便宜 12–48 萬/坪，實坪效益高，是西門自住指名度最高的輕屋齡名宅。" },
+          { d: "yonghe",   name: "勝開大地", tag: "大陳單元 2 首發", station: "永和水岸／近萬大線 LG05", age: "屋齡 6 年（2020 完工）", units: "大陳已完工社區", priceNum: 90.39, priceStr: "90.39 萬/坪", detail: "大陳公辦都更首個完工示範社區，直接受惠後續單元 3/6/7 聯動升級與 2027 年底萬大線永平國小站通車，價格已站穩 9 字頭。" },
+          { d: "zhonghe",  name: "冠德美境／大境", tag: "景安站步行 2–3 分", station: "景安站雙捷核心", age: "屋齡 ~8 年（2018 完工）", units: "205 戶", priceNum: 84.85, priceStr: "84.85 萬/坪", detail: "冠德品牌＋景安雙捷步行 2–3 分鐘黃金條件，單價領先景安 5–10 年均價（74.85 萬）約 10 萬，證明「品牌＋近站」在中和同樣高度抗跌。" },
+          { d: "wanhua",   name: "潤泰萬花園", tag: "南萬華・卡位萬大線", station: "青年公園／近 LG04 加蚋", age: "5–10 年輕屋齡", units: "潤泰品牌", priceNum: 83.81, priceStr: "83.81 萬/坪", detail: "潤泰精工＋青年公園萬坪綠地，2027 年底萬大線通車後將正式終結南萬華無捷運時代，自住氛圍遠比西門單純寧靜。" },
+          { d: "wanhua",   name: "台北晶麒", tag: "西門輕屋齡入門王", station: "西門／龍山寺間（康定路）", age: "屋齡 10 年（2016 完工）", units: "686 戶", priceNum: 76.75, priceStr: "76.75 萬/坪", detail: "2 房含車約 1,888–2,100 萬，單價竟然與三重站／頂溪 5–10 年均價（76 萬）打平！但社區達 686 戶且投資租客比例較高，看房須挑選高樓層與安靜棟別。" },
+          { d: "sanchong", name: "市政官邸 1 號（＆三重站圈對照）", tag: "二重左岸輕屋齡", station: "二重左岸／三重站圈", age: "5–10 年輕屋齡", units: "重劃社區", priceNum: 70.41, priceStr: "70.41 萬（三重站圈均 76.78 萬）", detail: "比二重左岸 0–5 年預售（78 萬）省近 8 萬/坪；若拉到三重站正核心 5–10 年均價約 76.78 萬/坪，相較三重站新屋（94.35 萬）直接省下 17.6 萬/坪！" },
+          { d: "sanchong", name: "新美齊 The Top", tag: "三重輕屋齡品牌宅", station: "三重區", age: "5–10 年輕屋齡", units: "品牌社區", priceNum: 68.08, priceStr: "68.08 萬/坪", detail: "貼近三重全區 5–10 年均價（69.54 萬/坪），若能接受略離雙捷核心的區位，用 6 字頭尾即可買到品牌輕屋齡電梯宅。" }
+        ]
+      }
+    };
+
+    let curTier = "codev";
+    let curTierDist = "all";
+
+    function renderTierList() {
+      const cfg = TIER_DATA[curTier];
+      document.getElementById("tierNote").textContent = cfg.note;
+      const items = cfg.items.filter(it => curTierDist === "all" || it.d === curTierDist);
+      const maxP = 145;
+
+      if (!items.length) {
+        document.getElementById("tierList").innerHTML = `<div class="callout">此分級目前無符合該區的指標樣本，請切換「全部四區」查看完整比對。</div>`;
+        return;
+      }
+
+      document.getElementById("tierList").innerHTML = items.map(it => {
+        const dm = DIST_META[it.d];
+        const pct = Math.min(100, (it.priceNum / maxP) * 100);
+        return `
+          <button type="button" class="tier-item" style="--t-color:${dm.color}">
+            <div class="tier-top">
+              <div class="tier-name">
+                <span class="badge" style="background:${dm.color}1A;color:${dm.color};">${dm.name}</span>
+                <span>${it.name}</span>
+                <span class="badge b-neutral">${it.tag}</span>
+              </div>
+              <div class="tier-price num">${it.priceStr}</div>
+            </div>
+            <div class="tier-meta">
+              <span>🚇 ${it.station}｜${it.age}${it.units !== "—" ? "｜" + it.units : ""}</span>
+              <span style="color:var(--accent);font-weight:700;">點看行情＆避雷 ▾</span>
+            </div>
+            <div class="bar-track" style="height:6px;margin-top:8px;">
+              <div class="bar-fill" style="width:${pct.toFixed(1)}%;background:${dm.color};"></div>
+            </div>
+            <div class="tier-detail">${it.detail}</div>
+          </button>
+        `;
+      }).join("");
+
+      document.querySelectorAll("#tierList .tier-item").forEach(btn => {
+        btn.addEventListener("click", () => btn.classList.toggle("open"));
+      });
+    }
+
+    document.getElementById("tierTabBar").addEventListener("click", e => {
+      const btn = e.target.closest(".seg-btn");
+      if (!btn) return;
+      document.querySelectorAll("#tierTabBar .seg-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      curTier = btn.dataset.tier;
+      renderTierList();
+    });
+    document.getElementById("tierDistBar").addEventListener("click", e => {
+      const btn = e.target.closest(".chip");
+      if (!btn) return;
+      document.querySelectorAll("#tierDistBar .chip").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      curTierDist = btn.dataset.td;
+      renderTierList();
+    });
+
+    /* ==================== V3: GOVERNMENT & FORUM OUTLOOK ==================== */
+    const OUTLOOK_DATA = [
+      {
+        id: "sanchong", name: "三重區", color: "#0F766E",
+        verdict: "市政×雙捷換血王・留意新案供給量",
+        projects: [
+          { st: "done", lbl: "已兌現", txt: "<strong>CITYLINK 三重店</strong>（2025/12/20 開幕）；<strong>新北第二行政中心「三重安芯中心」</strong>已於 <strong>2026/12/08 正式揭牌啟用</strong>（先嗇宮站 3 號口，7–22 樓局處進駐、3 樓聯合服務中心運作）。" },
+          { st: "wip",  lbl: "推進中", txt: "<strong>環狀線北環段</strong>全面動工＋<strong>Y22 站 113 億聯開案 2026/12 簽約</strong>（估 2033 完工，三蘆直達士林大直）；東森電視總部進駐二重左岸。" },
+          { st: "risk", lbl: "卡關變數", txt: "三重果菜市場遷蘆洲「銀河灣計畫」遭蘆洲民意反彈、內政部要求撤回重審，2026 轉討論原地平面式轉型。" }
+        ],
+        bull: "新北唯一大片重劃街廓＋424 公頃新北大都會公園＋機捷 1 站直吃台北雙星外溢＋第二行政中心公務就業潮，四區唯一人口淨流入（+2.9‰），PTT 公認 10 年後市容脫胎換骨幅度最大。",
+        bear: "都廳大院等千戶級大案交屋潮潛在轉售賣壓；二重左岸鄰頂崁工業區、餐飲生活圈仍待養成；缺乏北市或永和級明星國中學區；舊市區宮廟與違停短期難消。"
+      },
+      {
+        id: "zhonghe", name: "中和區", color: "#D97706",
+        verdict: "2027 萬大線最確定補漲引擎",
+        projects: [
+          { st: "wip",  lbl: "2027底完工", txt: "<strong>萬大中和線一期</strong>進度逾 95% 衝刺 <strong>2027 年底完工</strong>！LG06 中和站 134m 地下連通道結構已完工（站內 3 分轉環狀線），LG07 連城錦和、LG08 中和高中徹底打通連城路。" },
+          { st: "wip",  lbl: "推進中", txt: "<strong>秀朗橋北側 4.255 公頃區段徵收</strong> 2025 底驗收、首案已開工；<strong>保二總隊公辦都更</strong>（景平站旁，皇翔投資 82–84 億）興建中；中和站＆連城錦和聯開推進。" },
+          { st: "wip",  lbl: "中長期", txt: "<strong>中和光復線</strong>（新北段 3.1km、4 站接北市公館）已於 <strong>2026/09 底提報交通部審查</strong>；灰磘生醫智慧園區續推。" }
+        ],
+        bull: "2027 萬大線通車是四區「最近期、最確定」的軌道補漲催化劑；中和站升級雙捷轉乘，加上遠東世紀廣場／二八張科技廠辦穩定就業買盤，且 5–10 年均價仍在 69.8 萬親民區間。",
+        bear: "連城路路幅偏窄、景平路塞車與物流車混流短中期難解；區內充斥大量「乙工工業宅」（如中原周邊）與事務所產品，論壇頻繁提醒新手務必看清謄本用途以免踩貸款與轉手雷。"
+      },
+      {
+        id: "yonghe", name: "永和區", color: "#4338CA",
+        verdict: "大陳萬戶都更重塑西永和・交通瓶頸是考驗",
+        projects: [
+          { st: "wip",  lbl: "史上最大都更", txt: "<strong>永和大陳義胞社區（8.2 公頃・單元 1–7 全數招商完成，總規模破萬戶）</strong>：單元 2 勝開大地完工、單元 3 已拆、單元 6 漢皇 River Sky 動工（估 2029–2030 完工）、<strong>單元 7（3 棟 36F・1,522 戶）2026/09/19 正式拆除</strong>、單元 1（遠雄 1,524 戶）已簽約。" },
+          { st: "wip",  lbl: "2027底完工", txt: "<strong>萬大線 LG05 永平國小站</strong>將於 2027 年底完工，為西永和帶來第二條捷運線；新北住都中心下一步已鎖定<strong>頂溪周邊大基地公辦都更</strong>。" }
+        ],
+        bull: "一橋進古亭公館、治安與文教素質雙北外環頂標；大陳單元 1–7 全面改頭換面後，西永和水岸將誕生萬戶級全新住宅聚落，保值底氣最受 Mobile01／PTT 自住派推崇。",
+        bear: "「路小、巷窄、缺車位」仍是永恆硬傷；東永和（秀朗／福和）完全吃不到萬大線；論壇高度擔憂大陳破萬戶交屋後恐加重環河西路與中正橋尖峰塞車，且新案 92–110 萬基期已高。"
+      },
+      {
+        id: "wanhua", name: "萬華區（西門／南萬華）", color: "#C2410C",
+        verdict: "雙子星×萬大線雙核外溢・南北兩樣情",
+        projects: [
+          { st: "done", lbl: "已兌現", txt: "<strong>新「艋舺公園」已於 2026/10/17 改建開箱啟用</strong>，打開廣場視線與通透度，但後續街友安置與外溢管理仍在磨合中。" },
+          { st: "wip",  lbl: "2027–2029", txt: "<strong>萬大線 LG03 廈安、LG04 加蚋站（2027 底完工）</strong>終結南萬華無捷運時代；<strong>台北雙星（C1 53F／D1 70F）</strong>估 <strong>2027 底–2028 完工、2029 開幕營運</strong>，串聯郵政雙塔（估 2028）與台鐵 E1E2 明日台北埕（估 2030）。" },
+          { st: "risk", lbl: "實況變數", txt: "第一果菜與萬大魚類批發市場改建期長；2026 年底實況報導顯示，艋舺公園改建後部分未列冊街友外溢至康定路、桂林路與萬華車站周邊。" }
+        ],
+        bull: "台北市 12 區最後門牌窪地（西門 5–10 年 86.8 萬、南萬華中古 65 萬），西區門戶台北雙星 1 站外溢＋南萬華萬大線補漲雙引擎同步點火，且西門 2 房租金支撐極硬（毛投報 2.46%）。",
+        bear: "高齡人口 27.2% 結構短期難反轉；西門新案多規劃 14–25 坪小宅、投資與短租客出入較雜；預售案開價衝上 110–140 萬後，PTT 網友多質疑「同總價為何不買中正／大同／永和」的跨區比價抗性。"
+      }
+    ];
+
+    let curOutlookDist = "all";
+    function renderOutlookCards() {
+      const list = OUTLOOK_DATA.filter(o => curOutlookDist === "all" || o.id === curOutlookDist);
+      const grid = document.getElementById("outlookCards");
+      grid.style.gridTemplateColumns = list.length === 1 ? "1fr" : "";
+      grid.innerHTML = list.map(o => `
+        <article class="outlook-card" style="--o-color:${o.color}">
+          <div class="outlook-head">
+            <div>
+              <div style="font-size:16px;font-weight:900;color:${o.color};">${o.name}</div>
+              <div style="font-size:12.5px;font-weight:700;color:var(--ink-2);margin-top:2px;">${o.verdict}</div>
+            </div>
+            <span class="badge" style="background:${o.color}18;color:${o.color};">2026→2033</span>
+          </div>
+          <ul class="outlook-list">
+            ${o.projects.map(p => `
+              <li>
+                <span class="status-pill ${p.st === 'done' ? 'st-done' : (p.st === 'wip' ? 'st-wip' : 'st-risk')}">${p.lbl}</span>
+                ${p.txt}
+              </li>
+            `).join("")}
+          </ul>
+          <div class="forum-box">
+            <div><strong style="color:var(--good);">📈 論壇多頭共識（PTT／Dcard／M01）：</strong>${o.bull}</div>
+            <div><strong style="color:var(--bad);">📉 論壇空頭＆硬傷警訊：</strong>${o.bear}</div>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    document.getElementById("outlookDistBar").addEventListener("click", e => {
+      const btn = e.target.closest(".chip");
+      if (!btn) return;
+      document.querySelectorAll("#outlookDistBar .chip").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      curOutlookDist = btn.dataset.od;
+      renderOutlookCards();
+    });
+
     /* ==================== INIT ==================== */
     renderRadarChips();
     renderRadarSvg();
@@ -2472,6 +3114,9 @@
     renderMrtStations();
     renderQuadrantSvg();
     renderSubDistricts("sanchong");
+    renderAgeSlope();
+    renderTierList();
+    renderOutlookCards();
     renderCrimeSection();
     renderMigration();
     renderSocio();
